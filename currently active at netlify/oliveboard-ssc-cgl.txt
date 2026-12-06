@@ -1,0 +1,208 @@
+# pack: oliveboard-cgl | SSC CGL - Economy, Finance, Computer & Static GK extras | built around the syllabus areas listed at oliveboard.in/ssc-cgl (facts written in original wording)
+# format: Subject|Topic|Answer|Hint|Clue 1|Clue 2
+Economy|Fiscal Policy|Revenue Deficit|Spending|Arises when routine government spending outruns its regular income|Worked out by subtracting regular receipts from routine expenditure
+Economy|Fiscal Policy|Primary Deficit|Interest|Total borrowing need after leaving out interest on past debt|Zero value means fresh borrowing only pays old interest
+Economy|Fiscal Policy|FRBM Act|Discipline|Passed in 2003 to bring discipline to government borrowing|Its long form begins with Fiscal Responsibility
+Economy|Fiscal Policy|Deficit Financing|Printing|Meeting a gap in spending by borrowing or creating new money|In India it usually means borrowing from the market or the central bank
+Economy|Taxation|Direct Tax|Income|Burden stays on the person who pays it to the government|Income tax and corporate tax are examples
+Economy|Taxation|Indirect Tax|Consumers|Collected through the price of goods and services and passed on to buyers|GST is its best-known form
+Economy|Taxation|Progressive Tax|Slabs|Rate rises as taxable income rises|Income tax slabs in India follow this idea
+Economy|Taxation|TDS|Source|Tax deducted by the payer at the time of making certain payments|Salary, interest and rent often attract it
+Economy|Taxation|PAN|Card|Ten-character alphanumeric identity issued by the Income Tax Department|Needed to file returns and for large transactions
+Economy|Taxation|CGST|Centre|Part of GST collected by the Union on supplies within one state|Charged together with its state counterpart
+Economy|Taxation|SGST|State|Part of GST collected by a state on supplies within its own borders|Charged along with the Union's share
+Economy|Taxation|IGST|Interstate|GST levied on supplies between states and on imports|Collected by the Centre and then apportioned
+Economy|Taxation|GST Council|Article 279A|Constitutional forum that recommends tax rates and rules for the new indirect tax|Chaired by the Union Finance Minister
+Economy|Budget|Vote on Account|Interim|Parliament's permission to spend for part of a year before the full budget is passed|Usually taken in an election year for a few months
+Economy|Budget|Consolidated Fund of India|Article 266|Main government account into which all revenues and loans are paid|Money leaves it only with Parliament's approval
+Economy|Budget|Contingency Fund of India|Emergency|Advance kept for unforeseen spending until Parliament approves it|Held by the Finance Secretary on behalf of the President
+Economy|Budget|Public Account of India|Provident|Holds provident funds, small savings and deposits where government acts as banker|Under Article 266(2); payments from it need no annual vote
+Economy|Budget|Zero-Based Budgeting|Scratch|Every expense must be justified afresh each year|Popularised by Peter Pyhrr at Texas Instruments
+Economy|Governance|Public Accounts Committee|Watchdog|Parliamentary panel that examines audit reports on government spending|Chaired traditionally by a member of the Opposition
+Economy|Governance|Planning Commission|Plans|Body set up in 1950 that drew up Five-Year Plans till 2014|Replaced by a new think tank
+Economy|Governance|Central Vigilance Commission|Integrity|Apex anti-corruption body for Union government departments|Set up in 1964 on the Santhanam Committee's advice and made statutory in 2003
+Economy|Banking|Monetary Policy Committee|Six|Panel that fixes the benchmark repo rate to meet the inflation target|The RBI Governor chairs its six members
+Economy|Banking|Open Market Operations|Securities|Central bank buying or selling government bonds to manage liquidity|Selling bonds sucks money out of the banking system
+Economy|Banking|Marginal Standing Facility|Overnight|Window letting banks borrow overnight against government securities beyond the SLR limit|Its rate sits above the repo rate
+Economy|Banking|MCLR|Benchmark|Lending-rate benchmark that replaced the Base Rate in April 2016|Banks reset it monthly based on their cost of funds
+Economy|Banking|Non-Performing Asset|Default|Loan on which interest or principal stays unpaid for 90 days|Classified as substandard, doubtful or loss
+Economy|Banking|Payments Bank|Deposits|Small institution that takes deposits but cannot give loans|India Post launched one in 2018
+Economy|Banking|Small Finance Bank|Underserved|Licensed to reach underserved sections with basic banking and tiny loans|Must lend three-fourths of its adjusted net credit to the priority sector
+Economy|Banking|RTGS|Large|Real-time electronic transfer meant for big-value payments|Minimum amount is Rs 2 lakh per transaction
+Economy|Banking|NEFT|Batches|Electronic fund transfer settled in batches rather than individually|Now available round the clock on all days
+Economy|Banking|IMPS|Anytime|Instant interbank mobile payment service run by NPCI since 2010|Works round the clock including holidays
+Economy|Banking|KYC|Identity|Identity-verification norm banks apply before opening an account|Part of anti-money-laundering rules
+Economy|Banking|Priority Sector Lending|Farmers|RBI norm requiring banks to lend a set share to farming, small units and weaker sections|Domestic commercial banks must give 40% of adjusted net credit
+Economy|Banking|Kisan Credit Card|Crops|Scheme giving farmers cheap short-term loans for crops|Introduced in 1998-99 following a committee set up by NABARD
+Economy|Banking|Treasury Bill|Discount|Short-term government paper issued at a discount|Comes in 91, 182 and 364 day maturities
+Economy|Banking|Commercial Paper|Corporates|Unsecured short-term note issued by large companies|Spares them the need for a bank loan for working funds
+Economy|Banking|Sovereign Gold Bond|Grams|Government security denominated in grams of gold, issued through the RBI|Pays a fixed 2.5% interest every year
+Economy|Banking|Mutual Fund|Basket|Pool of investors' money managed by professionals|Investors hold units valued by NAV
+Economy|Banking|NPS|Retirement|Contribution-based retirement scheme regulated by PFRDA|Opened to all citizens in 2009
+Economy|Schemes|Atal Pension Yojana|Unorganised|Scheme guaranteeing Rs 1,000 to Rs 5,000 a month after age 60|Aimed at workers in the unorganised sector; launched in 2015
+Economy|Schemes|Mudra Yojana|Micro|Collateral-free loans for micro and small enterprises|Loan categories are named Shishu, Kishor and Tarun
+Economy|Schemes|Stand-Up India|Entrepreneurs|Bank loans of Rs 10 lakh to Rs 1 crore for SC/ST and women entrepreneurs|Launched in 2016 for new ventures
+Economy|Schemes|Make in India|Manufacturing|Campaign launched in 2014 to turn the country into a manufacturing hub|Its emblem is a lion made of cogs
+Economy|Schemes|Startup India|Innovation|Initiative launched in 2016 to support new ventures with tax benefits|Recognised ventures get compliance relief and funding support
+Economy|Schemes|Skill India|Training|Mission launched in 2015 to train young people for jobs|Its flagship scheme is Pradhan Mantri Kaushal Vikas Yojana
+Economy|Schemes|Swachh Bharat Mission|Sanitation|Cleanliness campaign launched on 2 October 2014|Aimed to end open defecation and improve waste management
+Economy|Schemes|Ayushman Bharat|Health cover|Health scheme launched in 2018 that insures poor families up to Rs 5 lakh yearly|Its insurance arm is PM-JAY
+Economy|Schemes|PM Kisan Samman Nidhi|Farmers|Income support of Rs 6,000 a year to farmer families|Paid in three equal instalments since 2019
+Economy|Schemes|Ujjwala Yojana|Cooking|Scheme giving free LPG connections to women from poor households|Launched in 2016 to replace firewood and cow dung
+Economy|Schemes|Sukanya Samriddhi Yojana|Daughters|Small-savings scheme for the girl child launched in 2015|Part of the Beti Bachao Beti Padhao campaign
+Economy|Microeconomics|Law of Demand|Price|When the price of a good rises, the quantity bought usually falls|The curve for it slopes downward from left to right
+Economy|Microeconomics|Elasticity|Responsiveness|Measure of how strongly quantity reacts to a change in price or income|Ratio of percentage changes
+Economy|Microeconomics|Opportunity Cost|Sacrifice|Value of the next best alternative given up when a choice is made|Core idea behind scarcity and choice
+Economy|Microeconomics|Monopoly|Single seller|Market with a lone seller and no close substitutes|The seller sets the price
+Economy|Microeconomics|Oligopoly|Few|Market dominated by a handful of large firms|Telecom and aviation often show this pattern
+Economy|Microeconomics|Perfect Competition|Many sellers|Market with many sellers, identical products and free entry|Individual firms are price takers
+Economy|Microeconomics|Monopsony|Lone buyer|Market in which there is only one buyer|Mirror image of a monopoly with one seller
+Economy|Microeconomics|Giffen Good|Inferior|Inferior good whose demand rises when its price rises|A Scottish statistician's name is attached to this paradox
+Economy|Microeconomics|Law of Diminishing Returns|Extra|Adding more of one input eventually yields smaller extra output|Illustrated by adding labourers to a fixed plot of land
+Economy|Microeconomics|Economies of Scale|Bigger|Average cost falls as the scale of production rises|Large factories often enjoy them
+Economy|Macroeconomics|GNP|National|Value of final goods and services produced by a country's residents wherever they live|GDP plus net income from abroad
+Economy|Macroeconomics|Nominal GDP|Current prices|Output measured at current-year prices|Rises with inflation even if volume is unchanged
+Economy|Macroeconomics|Real GDP|Constant|Output measured at base-year prices to remove inflation|Better guide to genuine growth
+Economy|Macroeconomics|Multiplier Effect|Ripple|An initial rise in spending leads to a larger rise in income|Size depends on the marginal propensity to consume
+Economy|Macroeconomics|Balance of Payments|External|Record of all economic transactions between a country and the rest of the world|Has a current account and a capital account
+Economy|Macroeconomics|Current Account Deficit|Imports|Shortfall when imports of goods and services exceed exports and remittance earnings|Funded by capital inflows such as FDI and portfolio money
+Economy|Macroeconomics|Foreign Exchange Reserves|Dollars|Overseas currencies, gold and SDRs held by the central bank|Used to defend the rupee and pay for imports
+Economy|Macroeconomics|Devaluation|Fixed|Deliberate cut in a currency's value under a fixed exchange-rate regime|India did it in July 1991 as part of the reforms
+Economy|Macroeconomics|FDI|Investment|Investment by an overseas entity that gives lasting control or a significant stake|Routed through the automatic or the government approval route
+Economy|Macroeconomics|FPI|Portfolio|Overseas investment in shares and bonds without management control|Often called hot money because it flows out quickly
+Economy|Macroeconomics|Special Economic Zone|Duty-free|Designated enclave treated as foreign territory for trade and tax purposes|Policy launched in 2000 and legislated in 2005
+Economy|Macroeconomics|Disinvestment|Stake sale|Sale of the government's equity in public sector enterprises|Raises funds without raising taxes
+Economy|Macroeconomics|Liberalisation|Reforms|Easing of government controls on business, central to the 1991 reforms|Went with privatisation and globalisation under Manmohan Singh as Finance Minister
+Economy|Planning|Harrod-Domar Model|First Plan|Growth theory behind India's First Five-Year Plan|Links growth to the savings rate and the capital-output ratio
+Economy|Planning|Mahalanobis Model|Heavy industry|Strategy of the Second Plan emphasising heavy industry|Designed by a statistician of the Indian Statistical Institute
+Economy|Planning|Bombay Plan|Tata-Birla|Blueprint of 1944 by leading industrialists for economic development|Influenced post-independence planning
+Economy|Indicators|Wholesale Price Index|Bulk|Tracks how the cost of goods traded in bulk between businesses is changing|Compiled by the Office of Economic Adviser
+Economy|Indicators|Consumer Price Index|Retail|Measures changes in what households pay for a basket of goods and services|India's headline inflation is based on it
+Economy|Indicators|Gini Coefficient|Inequality|Measure of income inequality ranging from 0 to 1|Named after an Italian statistician
+Economy|Indicators|Poverty Line|Calorie|Income or consumption level below which a person is counted as poor|Earlier linked to minimum calorie intake
+Economy|Indicators|Index of Industrial Production|Factories|Tracks changes in the volume of output of mines, factories and utilities|Released monthly by the National Statistical Office
+Finance|Accounting|Double Entry System|Debit|Each transaction is recorded with equal debit and credit|Luca Pacioli is called the father of this bookkeeping approach
+Finance|Accounting|Journal|Original|Book where transactions are first recorded in date order|Called the book of original entry
+Finance|Accounting|Ledger|Accounts|Book that groups transactions account by account|Known as the book of final entry
+Finance|Accounting|Trial Balance|Agreement|List of all ledger closing figures drawn up to test arithmetical accuracy|Tallying does not prove that every error is absent
+Finance|Accounting|Balance Sheet|Position|Statement of assets, liabilities and owner's capital on a given date|Shows the financial position, like a photograph
+Finance|Accounting|Accrual Basis|Earned|Income and costs are recorded when earned or incurred rather than when cash moves|Opposite of the cash-based method
+Finance|Accounting|Going Concern|Continuity|Assumption that a business will keep operating for the foreseeable future|Underlies the valuation of assets at cost
+Finance|Accounting|Conservatism|Caution|Provide for all expected losses but never anticipate profits|Also known as the doctrine of prudence
+Finance|Accounting|Depreciation|Wear|Systematic spread of a fixed asset's cost over its useful life|Reflects wear and tear or obsolescence
+Finance|Accounting|Straight Line Method|Equal|Same amount of depreciation charged every year|Computed as cost minus scrap value, divided by useful life
+Finance|Accounting|Written Down Value Method|Reducing|Depreciation charged at a fixed percentage on the shrinking balance of the asset|Gives higher charges in the early years
+Finance|Accounting|Goodwill|Reputation|Intangible asset arising from a firm's reputation and customer base|Paid for when a business is bought above its net worth
+Finance|Accounting|Capital Expenditure|Long-term|Spending that creates or improves an asset benefiting many years|Appears on the balance sheet, not in the income statement
+Finance|Accounting|Revenue Expenditure|Day-to-day|Spending that only maintains earning capacity for the current year|Charged fully against income in the same period
+Finance|Accounting|Contingent Liability|Uncertain|Possible obligation that depends on a future uncertain event|Disclosed in notes rather than recorded in accounts
+Finance|Accounting|Bank Reconciliation Statement|Mismatch|Explains differences between the cash book and the passbook|Prepared to find reasons like unpresented cheques
+Finance|Accounting|Bill of Exchange|Drawer|Written order by a drawer asking a drawee to pay a fixed sum|Governed by the Negotiable Instruments Act, 1881
+Finance|Accounting|Promissory Note|Promise|Written undertaking by the maker to pay a fixed sum on demand or later|Cannot be made payable to the bearer on demand
+Finance|Accounting|FIFO|Oldest|Stock bought first is assumed to be issued first|Permitted for valuation in India, unlike LIFO
+Finance|Accounting|Current Ratio|Liquidity|Short-term assets divided by short-term liabilities|An ideal level is often taken as 2 to 1
+Finance|Accounting|Cash Flow Statement|Movement|Report of cash inflows and outflows during a period|Divided into operating, investing and financing activities
+Finance|Companies|Debenture|Loan|Certificate acknowledging a company's debt, usually with fixed interest|Holders are creditors, not owners
+Finance|Companies|Preference Share|Priority|Stock that gets fixed dividend before ordinary holders are paid|Also has priority when the company is wound up
+Finance|Companies|Equity Share|Owners|Ordinary stock giving voting rights and a claim on residual profits|Holders bear the highest risk
+Finance|Companies|Bonus Shares|Free|Extra stock handed to existing holders out of reserves at no cost|Does not bring in fresh cash
+Finance|Companies|Rights Issue|Existing|Offer of new shares to current holders in proportion to what they own|Usually priced at a discount
+Finance|Companies|Securities Premium|Excess|Amount received over the face value of shares|Credited to a separate reserve account
+Finance|Companies|Dividend|Payout|Part of profit distributed to shareholders|Declared by directors and approved at the annual general meeting
+Finance|Companies|Companies Act 2013|Corporate law|Principal law governing company incorporation in India|Replaced the 1956 Act
+Finance|Companies|Insolvency and Bankruptcy Code|IBC|2016 law for time-bound resolution of failing companies|Brought in a tribunal-based route for resolution
+Finance|Companies|Shell Company|Paper|Firm with no real operations used for holding assets or routing money|Often scrutinised in black money probes
+Finance|Companies|NAV|Per unit|Market worth of a fund's holdings less liabilities, divided by units outstanding|Declared every business day for open-ended schemes
+Finance|Auditing|Audit|Examination|Independent examination of books to give a true and fair opinion|Statutory for companies under the Companies Act
+Computer|MS Office|MS Word|Documents|Word-processing program of the Microsoft Office suite|Saves files with the .docx extension
+Computer|MS Office|MS Excel|Spreadsheets|Microsoft program that organises data in rows, columns and cells|Formulas begin with an equals sign
+Computer|MS Office|PowerPoint|Slides|Presentation program of Microsoft Office|Files use the .pptx extension
+Computer|MS Office|Mail Merge|Letters|Feature that produces many personalised letters from one template and a data list|Commonly used to send invitations or notices
+Computer|MS Office|Macro|Automation|Recorded series of commands that automates a repeated task|Written in VBA in Microsoft Office
+Computer|MS Office|VLOOKUP|Table|Excel function that searches the first column of a table and returns a value from the same row|Its V stands for vertical
+Computer|MS Office|Pivot Table|Summaries|Tool that summarises large data sets by dragging fields into rows and columns|Found under the Insert tab of Excel
+Computer|MS Office|Undo|Reverse|Command that reverses the last action|Keyboard shortcut is Ctrl plus Z
+Computer|Devices|Joystick|Games|Input device with a movable stick used mainly for games|Also used to control cranes and simulators
+Computer|Devices|Light Pen|Screen|Pointing device touched to a screen to select or draw|Detects light from the display
+Computer|Devices|Barcode Reader|Stripes|Input device that reads patterns of vertical lines on products|Used at supermarket billing counters
+Computer|Devices|OCR|Text|Technology that converts printed or handwritten characters into editable text|Used to digitise scanned pages
+Computer|Devices|OMR|Marks|Technology that detects pencilled marks on answer sheets|Used for objective exams
+Computer|Devices|MICR|Cheques|Technology that reads magnetic ink characters printed on cheques|Speeds up bank clearing
+Computer|Devices|Plotter|Drawings|Output device that prints large drawings such as maps and blueprints|Uses pens or inkjet heads
+Computer|Devices|Monitor|Display|Output device that shows text and images on a screen|Also known as a visual display unit
+Computer|Devices|Motherboard|Main board|Main circuit board that connects the CPU, memory and other parts|Everything else plugs into it
+Computer|Devices|SSD|Flash|Storage drive with no moving parts based on flash memory|Faster and quieter than a spinning hard disk
+Computer|Devices|Virtual Memory|Swap|Space on the disk that acts as extra RAM when the real one runs low|Managed by the operating system
+Computer|Devices|Register|Fastest|Smallest and fastest storage inside the CPU|Holds data being processed at the moment
+Computer|Software|Firmware|Embedded|Permanent software stored on a chip inside hardware|BIOS is a familiar example
+Computer|Software|System Software|Foundation|Programs that run the hardware and support everything else|Operating platforms and device drivers belong here
+Computer|Software|Application Software|Tasks|Programs designed for users to do specific tasks like writing or accounting|Word processors and browsers are examples
+Computer|Software|Freeware|No cost|Copyrighted software given away free but without code access|Differs from shareware, which is free only for a trial
+Computer|Software|Open Source|Code|Software whose code is freely available to study and modify|Linux is a famous example
+Computer|Software|Interpreter|Line by line|Translator that executes a program one line at a time|Python commonly runs this way
+Computer|Software|Assembler|Machine|Translator that converts assembly language into machine code|Sits between low-level code and the CPU
+Computer|Software|Binary|Two digits|Number system that uses only 0 and 1|The base of all digital computing
+Computer|Software|Hexadecimal|Sixteen|Number system with base 16 using digits and letters A to F|Often used for colour codes and memory addresses
+Computer|Software|ASCII|Characters|Code that represents text characters using seven bits|Stands for American Standard Code for Information Interchange
+Computer|Networks|Router|Traffic|Device that forwards data packets between different networks|Connects a home network to the internet
+Computer|Networks|Modem|Signals|Device that converts digital signals into analogue ones for telephone lines|Its name joins modulator and demodulator
+Computer|Networks|Hub|Broadcast|Simple device that sends incoming data to every connected port|Less intelligent than a switch
+Computer|Networks|Topology|Layout|Arrangement of computers and links in a network|Star, bus and ring are types
+Computer|Networks|DNS|Names|System that translates website names into IP addresses|Often called the phonebook of the internet
+Computer|Networks|TCP/IP|Protocol|Core suite of rules that lets computers communicate over the internet|Packs data into packets and routes them
+Computer|Networks|VPN|Tunnel|Service creating an encrypted tunnel over a public network|Hides your location by routing traffic through another server
+Computer|Networks|Cookie|Browser|Small file a website stores in your browser to remember you|Keeps shopping carts and logins alive
+Computer|Networks|Search Engine|Query|Program that finds web pages matching a typed query|Google, Bing and DuckDuckGo are examples
+Computer|Security|Trojan Horse|Disguise|Malicious program that pretends to be useful software|Takes its name from a Greek legend of a hollow wooden gift
+Computer|Security|Worm|Self-spreading|Malware that copies itself across networks without needing a host file|A famous 1988 outbreak by Robert Morris clogged the early internet
+Computer|Security|Ransomware|Hostage|Malware that locks files and demands payment to unlock them|WannaCry in 2017 was a notorious case
+Computer|Security|Spyware|Snooping|Malware that secretly gathers information about a user|Keyloggers are a kind of it
+Computer|Security|Encryption|Scrambling|Converting readable data into coded form to protect it|Only someone with the key can decode it
+Computer|India|IT Act 2000|Cyber law|India's main law dealing with cyber crime and e-commerce|Amended in 2008 to cover new offences
+Computer|India|DigiLocker|Documents|Government cloud service to store and share official documents|Launched in 2015 under Digital India
+Computer|India|Aadhaar|Identity|Twelve-digit unique identity number issued by UIDAI|Linked to biometric and demographic data
+Computer|India|BHIM|UPI app|Government-backed UPI payment app launched in 2016|Named in honour of Dr B R Ambedkar
+Computer|History|Vacuum Tube|First generation|Switching device used in first-generation computers|Bulky, hot and short-lived
+Computer|History|Transistor|Second generation|Semiconductor device that replaced bulky tubes in the second generation|Invented at Bell Labs in 1947
+Computer|History|Integrated Circuit|Third generation|Chip packing many transistors on a single piece of silicon|Jack Kilby built the first one at Texas Instruments
+Computer|History|Microprocessor|Fourth generation|Entire CPU on a single chip|Intel's 4004 of 1971 was the first
+Static GK|Musical Instruments|Sitar|Ravi Shankar|String instrument made famous worldwide by Pandit Ravi Shankar|Has a long neck, movable frets and sympathetic strings
+Static GK|Musical Instruments|Sarod|Amjad Ali Khan|Fretless string instrument associated with Ustad Amjad Ali Khan|Has a metal fingerboard
+Static GK|Musical Instruments|Santoor|Shivkumar Sharma|Hammered dulcimer from Kashmir popularised by Pandit Shivkumar Sharma|Played with two curved mallets
+Static GK|Musical Instruments|Shehnai|Bismillah Khan|Reed wind instrument linked with Ustad Bismillah Khan|Played at weddings and temples
+Static GK|Musical Instruments|Tabla|Zakir Hussain|Pair of hand drums made famous by Ustad Zakir Hussain|The two drums are called dayan and bayan
+Static GK|Musical Instruments|Bansuri|Hariprasad Chaurasia|Bamboo flute associated with Pandit Hariprasad Chaurasia|Linked to Lord Krishna
+Static GK|Musical Instruments|Mridangam|Carnatic|Two-headed barrel drum of Carnatic music|Accompanies Bharatanatyam and vocal concerts
+Static GK|Musical Instruments|Veena|Saraswati|String instrument held by the goddess of learning|The Carnatic version has a large resonating gourd
+Static GK|Musical Instruments|Nadaswaram|Temple|Long double-reed wind instrument of South India|Traditionally played at temples and weddings with a thavil
+Static GK|Musical Instruments|Ghatam|Clay pot|Earthenware pot used as percussion in Carnatic ensembles|Played with fingers and palms
+Static GK|Dance|Ghoomar|Rajasthan|Traditional dance of Rajasthan performed by women in swirling skirts|Associated with the Rajput community
+Static GK|Dance|Lavani|Maharashtra|Folk form of Maharashtra with powerful rhythm and dholki beats|Often performed by women in nine-yard saris
+Static GK|Festivals|Pongal|Tamil Nadu|Four-day harvest festival of Tamil Nadu|Rice is boiled until it overflows in a new pot
+Static GK|Festivals|Onam|Kerala|Harvest festival of Kerala marked by pookalam and a feast|Welcomes the legendary king Mahabali
+Static GK|Festivals|Bihu|Assam|Group of spring and harvest festivals of Assam|Rongali is the main one in April
+Static GK|Festivals|Hornbill Festival|Nagaland|Annual celebration showcasing the cultures of Naga tribes|Held in December near Kohima
+Static GK|Languages|Tamil|Sangam|First Indian language to get classical status, in 2004|Home of the ancient Sangam literature
+Static GK|Languages|Telugu|Andhra|Classical status granted in 2008, the same year as Kannada|Spoken mainly in Andhra Pradesh and Telangana
+Static GK|Languages|Kannada|Karnataka|Classical status granted in 2008, the same year as Telugu|Its oldest known work is the Kavirajamarga
+Static GK|Languages|Malayalam|Kerala|Declared a classical language in 2013|Spoken mainly in Kerala and Lakshadweep
+Static GK|Languages|Odia|Odisha|Declared a classical language in 2014|Spoken mainly in the state of Jagannath Puri
+Static GK|Heritage|Brihadisvara Temple|Big Temple|Chola temple at Thanjavur built by Rajaraja I|Completed around 1010 CE and is a UNESCO site
+Static GK|Heritage|Konark Sun Temple|Odisha|Thirteenth-century temple shaped like a chariot of the sun god|Built by Narasimhadeva I of the Eastern Ganga dynasty
+Static GK|Heritage|Hampi|Vijayanagara|Ruined capital of the Vijayanagara empire on the Tungabhadra|Famous for the Virupaksha temple and stone chariot
+Static GK|Heritage|Khajuraho|Chandela|Temple complex in Madhya Pradesh built by the Chandela dynasty|Known for intricate sculptures
+Static GK|Heritage|Ajanta Caves|Murals|Rock-cut Buddhist monasteries in Maharashtra famed for wall paintings|Cut into a horseshoe-shaped gorge
+Static GK|Heritage|Ellora Caves|Kailasa|Rock-cut complex in Maharashtra with Buddhist, Hindu and Jain monuments|Its Kailasa temple is carved from a single rock
+Static GK|Heritage|Sanchi Stupa|Ashoka|Great Buddhist monument near Bhopal commissioned by Ashoka|Famous for its carved gateways called toranas
+Static GK|Heritage|Red Fort|Delhi|Mughal fortress where the Prime Minister hoists the flag on 15 August|Built by Shah Jahan from red sandstone
+Static GK|Heritage|Gateway of India|Mumbai|Basalt arch in Mumbai built to mark a royal visit in 1911|Designed by George Wittet
+Static GK|Heritage|Charminar|Old city|Four-minaret monument built by Quli Qutb Shah in 1591|Stands in the heart of Hyderabad
+Static GK|Heritage|India Gate|War memorial|Memorial in New Delhi honouring soldiers of World War I|Designed by Edwin Lutyens
+Static GK|Sports|Ranji Trophy|Cricket|Premier domestic first-class cricket tournament of India|Named after a famous Nawanagar prince-cricketer
+Static GK|Sports|Santosh Trophy|Football|Premier national football tournament contested by states and units|Started in 1941 in memory of a patron's father
+Static GK|Sports|Durand Cup|Shimla|One of the oldest football tournaments in Asia|Started in 1888 as an army competition
+Static GK|Sports|Thomas Cup|Badminton|World men's team badminton championship|India won it for the first time in 2022
+Static GK|Sports|Uber Cup|Women|World women's team badminton championship|Contested together with the men's Thomas Cup
+Static GK|Sports|Davis Cup|Tennis|Annual international men's team competition in tennis|Started in 1900 between the USA and Britain
+Static GK|Sports|Khel Ratna|Highest|Highest sporting honour in India|Renamed after hockey wizard Major Dhyan Chand in 2021
+Static GK|Sports|Dhyan Chand Award|Lifetime|Lifetime achievement award for sportspersons|Instituted in 2002
