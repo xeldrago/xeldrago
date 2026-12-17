@@ -1,0 +1,185 @@
+# Tamil film clues for Hangman. Format: Title (must match the deck title)|Year|Director|Lead cast|Music director
+# Only facts I am confident of are included; titles I was unsure about are left out (they keep the plain deck clue).
+Thani Oruvan|2015|Mohan Raja|Jayam Ravi, Arvind Swamy and Nayanthara|Hiphop Tamizha
+Papanasam|2015|Jeethu Joseph|Kamal Haasan and Gautami|Ghibran
+Yennai Arindhaal|2015|Gautham Menon|Ajith Kumar, Trisha and Arun Vijay|Harris Jayaraj
+Maari|2015|Balaji Mohan|Dhanush and Kajal Aggarwal|Anirudh Ravichander
+Uttama Villain|2015|Ramesh Aravind|Kamal Haasan, Pooja Kumar and K. Balachander|Ghibran
+Dharma Durai|2016|Seenu Ramasamy|Vijay Sethupathi and Tamannaah|Yuvan Shankar Raja
+Miruthan|2016|Shakti Soundar Rajan|Jayam Ravi and Lakshmi Menon|D. Imman
+Naanum Rowdy Dhaan|2015|Vignesh Shivan|Vijay Sethupathi and Nayanthara|Anirudh Ravichander
+36 Vayadhinile|2015|Roshan Andrrews|Jyothika|Santhosh Narayanan
+Rajini Murugan|2016|Ponram|Sivakarthikeyan, Keerthy Suresh and Soori|D. Imman
+Jil Jung Juk|2016|Deeraj Vaidy|Siddharth|Vishal Chandrashekhar
+Sathuranga Vettai|2014|H. Vinoth|Natty and Ishara Nair|Sean Roldan
+Kabali|2016|Pa. Ranjith|Rajinikanth and Radhika Apte|Santhosh Narayanan
+Theri|2016|Atlee|Vijay, Samantha and Amy Jackson|G. V. Prakash Kumar
+24|2016|Vikram Kumar|Suriya, Samantha and Nithya Menen|A. R. Rahman
+Iru Mugan|2016|Anand Shankar|Vikram, Nayanthara and Nithya Menen|Harris Jayaraj
+Kodi|2016|R. S. Durai Senthilkumar|Dhanush and Trisha|Santhosh Narayanan
+Remo|2016|Bakkiyaraj Kannan|Sivakarthikeyan and Keerthy Suresh|Anirudh Ravichander
+Kaashmora|2016|Gokul|Karthi and Nayanthara|Santhosh Narayanan
+Achcham Yenbadhu Madamaiyada|2016|Gautham Menon|Silambarasan and Manjima Mohan|A. R. Rahman
+Kaththi Sandai|2016|Suraj|Vishal, Tamannaah and Vadivelu|Hiphop Tamizha
+Rekka|2016|Rathina Siva|Vijay Sethupathi and Lakshmi Menon|D. Imman
+Bogan|2017|Lakshman|Jayam Ravi and Arvind Swamy|D. Imman
+Thodari|2016|Prabhu Solomon|Dhanush and Keerthy Suresh|D. Imman
+Vikram Vedha|2017|Pushkar and Gayathri|R. Madhavan and Vijay Sethupathi|Sam C. S.
+Mersal|2017|Atlee|Vijay, Samantha, Kajal Aggarwal and Nithya Menen|A. R. Rahman
+Vivegam|2017|Siva|Ajith Kumar, Vivek Oberoi and Kajal Aggarwal|Anirudh Ravichander
+Bairavaa|2017|Bharathan|Vijay and Keerthy Suresh|Santhosh Narayanan
+Velaikkaran|2017|Mohan Raja|Sivakarthikeyan, Nayanthara and Fahadh Faasil|Anirudh Ravichander
+Thupparivaalan|2017|Mysskin|Vishal and Prasanna|Arrol Corelli
+Aruvi|2017|Arun Prabu Purushothaman|Aditi Balan|Bindhu Malini and Vedanth Bharadwaj
+Spyder|2017|A. R. Murugadoss|Mahesh Babu, Rakul Preet Singh and S. J. Suryah|Harris Jayaraj
+Dora|2017|Doss Ramasamy|Nayanthara|Vivek-Mervin
+Kaatru Veliyidai|2017|Mani Ratnam|Karthi and Aditi Rao Hydari|A. R. Rahman
+Aramm|2017|Gopi Nainar|Nayanthara|Ghibran
+Sketch|2018|Vijay Chandar|Vikram and Tamannaah|S. Thaman
+Kaala|2018|Pa. Ranjith|Rajinikanth and Huma Qureshi|Santhosh Narayanan
+Vada Chennai|2018|Vetrimaaran|Dhanush, Aishwarya Rajesh and Andrea Jeremiah|Santhosh Narayanan
+Sarkar|2018|A. R. Murugadoss|Vijay and Keerthy Suresh|A. R. Rahman
+Seemaraja|2018|Ponram|Sivakarthikeyan and Samantha|D. Imman
+Kadaikutty Singam|2018|Pandiraj|Karthi and Sayyeshaa|D. Imman
+Kolamavu Kokila|2018|Nelson Dilipkumar|Nayanthara and Yogi Babu|Anirudh Ravichander
+Kolamaavu Kokila|2018|Nelson Dilipkumar|Nayanthara and Yogi Babu|Anirudh Ravichander
+Chekka Chivantha Vaanam|2018|Mani Ratnam|Arvind Swamy, Silambarasan, Vijay Sethupathi and Arun Vijay|A. R. Rahman
+96|2018|C. Prem Kumar|Vijay Sethupathi and Trisha|Govind Vasantha
+Pariyerum Perumal|2018|Mari Selvaraj|Kathir and Anandhi|Santhosh Narayanan
+Thaanaa Serndha Koottam|2018|Vignesh Shivan|Suriya and Keerthy Suresh|Anirudh Ravichander
+Ratsasan|2018|Ram Kumar|Vishnu Vishal and Amala Paul|Ghibran
+Kanaa|2018|Arunraja Kamaraj|Aishwarya Rajesh, Sathyaraj and Sivakarthikeyan|Dhibu Ninan Thomas
+Kalakalappu 2|2018|Sundar C.|Jiiva, Jai, Shiva and Catherine Tresa|Hiphop Tamizha
+Diya|2018|A. L. Vijay|Sai Pallavi|Sam C. S.
+Bigil|2019|Atlee|Vijay and Nayanthara|A. R. Rahman
+Petta|2019|Karthik Subbaraj|Rajinikanth, Vijay Sethupathi and Simran|Anirudh Ravichander
+Viswasam|2019|Siva|Ajith Kumar and Nayanthara|D. Imman
+NGK|2019|Selvaraghavan|Suriya, Sai Pallavi and Rakul Preet Singh|Yuvan Shankar Raja
+Asuran|2019|Vetrimaaran|Dhanush and Manju Warrier|G. V. Prakash Kumar
+Kaithi|2019|Lokesh Kanagaraj|Karthi|Sam C. S.
+Super Deluxe|2019|Thiagarajan Kumararaja|Vijay Sethupathi, Samantha, Fahadh Faasil and Ramya Krishnan|Yuvan Shankar Raja
+Comali|2019|Pradeep Ranganathan|Jayam Ravi and Kajal Aggarwal|Hiphop Tamizha
+Sarvam Thaala Mayam|2019|Rajiv Menon|G. V. Prakash Kumar and Aparna Balamurali|A. R. Rahman
+Adanga Maru|2018|Karthik Thangavel|Jayam Ravi and Raashi Khanna|Sam C. S.
+Airaa|2019|K. M. Sarjun|Nayanthara|Sundaramurthy K. S.
+Game Over|2019|Ashwin Saravanan|Taapsee Pannu|Ron Ethan Yohann
+Dev|2019|Rajath Ravishankar|Karthi and Rakul Preet Singh|Harris Jayaraj
+Oh My Kadavule|2020|Ashwath Marimuthu|Ashok Selvan, Ritika Singh and Vani Bhojan|Leon James
+Thambi|2019|Jeethu Joseph|Karthi, Jyothika and Sathyaraj|Govind Vasantha
+90ML|2019|Anita Udeep|Oviya|Silambarasan
+Devarattam|2019|M. Muthaiah|Gautham Karthik and Manjima Mohan|Nivas K. Prasanna
+Gorilla|2019|Don Sandy|Jiiva and Shalini Pandey|Sam C. S.
+Pyaar Prema Kaadhal|2018|Elan|Harish Kalyan and Raiza Wilson|Yuvan Shankar Raja
+Kanchana 3|2019|Raghava Lawrence|Raghava Lawrence, Oviya and Vedhika|
+Darbar|2020|A. R. Murugadoss|Rajinikanth and Nayanthara|Anirudh Ravichander
+Soorarai Pottru|2020|Sudha Kongara|Suriya and Aparna Balamurali|G. V. Prakash Kumar
+Naadodigal 2|2020|P. Samuthirakani|Sasikumar and Anjali|Justin Prabhakaran
+Vaanam Kottattum|2020|Dhana|Vikram Prabhu, Sarath Kumar and Radhika|Sid Sriram
+Ka Pae Ranasingam|2020|P. Virumandi|Vijay Sethupathi and Aishwarya Rajesh|Ghibran
+Kannum Kannum Kollaiyadithaal|2020|Desingh Periyasamy|Dulquer Salmaan and Ritu Varma|Masala Coffee
+Penguin|2020|Eashvar Karthic|Keerthy Suresh|Santhosh Narayanan
+Sathru|2019|Naveen Nanjundan|Kathir and Srushti Dange|
+Master|2021|Lokesh Kanagaraj|Vijay, Vijay Sethupathi and Malavika Mohanan|Anirudh Ravichander
+Karnan|2021|Mari Selvaraj|Dhanush and Rajisha Vijayan|Santhosh Narayanan
+Sulthan|2021|Bakkiyaraj Kannan|Karthi and Rashmika Mandanna|Vivek-Mervin
+Doctor|2021|Nelson Dilipkumar|Sivakarthikeyan, Priyanka Mohan and Vinay Rai|Anirudh Ravichander
+Annaatthe|2021|Siva|Rajinikanth, Nayanthara and Keerthy Suresh|D. Imman
+Jagame Thandhiram|2021|Karthik Subbaraj|Dhanush and Aishwarya Lekshmi|Santhosh Narayanan
+Maara|2021|Dhilip Kumar|R. Madhavan and Shraddha Srinath|Ghibran
+Eeswaran|2021|Suseenthiran|Silambarasan and Nidhhi Agerwal|S. Thaman
+Netrikann|2021|Milind Rau|Nayanthara|Girishh Gopalakrishnan
+Mookuthi Amman|2020|R. J. Balaji and N. J. Saravanan|Nayanthara and R. J. Balaji|Girishh Gopalakrishnan
+Raatchasi|2019|Sy. Gowthamraj|Jyothika|Sean Roldan
+Vikram|2022|Lokesh Kanagaraj|Kamal Haasan, Vijay Sethupathi and Fahadh Faasil|Anirudh Ravichander
+Beast|2022|Nelson Dilipkumar|Vijay and Pooja Hegde|Anirudh Ravichander
+Valimai|2022|H. Vinoth|Ajith Kumar, Kartikeya Gummakonda and Huma Qureshi|Yuvan Shankar Raja
+Cobra|2022|R. Ajay Gnanamuthu|Vikram, Srinidhi Shetty and Irfan Pathan|A. R. Rahman
+Etharkkum Thunindhavan|2022|Pandiraj|Suriya and Priyanka Mohan|D. Imman
+Vendhu Thanindhathu Kaadu|2022|Gautham Menon|Silambarasan and Siddhi Idnani|A. R. Rahman
+Thiruchitrambalam|2022|Mithran R. Jawahar|Dhanush, Nithya Menen and Priya Bhavani Shankar|Anirudh Ravichander
+Don|2022|Cibi Chakravarthy|Sivakarthikeyan, Priyanka Mohan and S. J. Suryah|Anirudh Ravichander
+Maaveeran|2023|Madonne Ashwin|Sivakarthikeyan, Aditi Shankar and Mysskin|Bharath Sankar
+Kadaisi Vivasayi|2022|M. Manikandan|Nallandi and Vijay Sethupathi|Santhosh Narayanan
+Mahaan|2022|Karthik Subbaraj|Vikram and Dhruv Vikram|Santhosh Narayanan
+Gargi|2022|Gautham Ramachandran|Sai Pallavi|Govind Vasantha
+Iravin Nizhal|2022|R. Parthiban|R. Parthiban and Brigida Saga|A. R. Rahman
+Jailer|2023|Nelson Dilipkumar|Rajinikanth, Shiva Rajkumar, Jackie Shroff and Vinayakan|Anirudh Ravichander
+Leo|2023|Lokesh Kanagaraj|Vijay, Trisha and Sanjay Dutt|Anirudh Ravichander
+Ponniyin Selvan|2022|Mani Ratnam|Vikram, Aishwarya Rai, Karthi, Jayam Ravi and Trisha|A. R. Rahman
+Ponniyin Selvan 2|2023|Mani Ratnam|Vikram, Aishwarya Rai, Karthi, Jayam Ravi and Trisha|A. R. Rahman
+Thunivu|2023|H. Vinoth|Ajith Kumar and Manju Warrier|Ghibran
+Vaathi|2023|Venky Atluri|Dhanush and Samyuktha|G. V. Prakash Kumar
+Mark Antony|2023|Adhik Ravichandran|Vishal and S. J. Suryah|G. V. Prakash Kumar
+Japan|2023|Raju Murugan|Karthi and Anu Emmanuel|G. V. Prakash Kumar
+Blue Star|2024|S. Jayakumar|Ashok Selvan and Shanthanu Bhagyaraj|Govind Vasantha
+Maamannan|2023|Mari Selvaraj|Udhayanidhi Stalin, Vadivelu, Fahadh Faasil and Keerthy Suresh|A. R. Rahman
+Chithha|2023|S. U. Arun Kumar|Siddharth|
+Pathu Thala|2023|Obeli N. Krishna|Silambarasan and Gautham Karthik|A. R. Rahman
+Por Thozhil|2023|Vignesh Raja|Sarath Kumar and Ashok Selvan|Jakes Bejoy
+Anbarivu|2022|Aswin Raam|Hiphop Tamizha Adhi and Kashmira Pardeshi|Hiphop Tamizha
+Maharaja|2024|Nithilan Saminathan|Vijay Sethupathi and Anurag Kashyap|B. Ajaneesh Loknath
+Amaran|2024|Rajkumar Periasamy|Sivakarthikeyan and Sai Pallavi|G. V. Prakash Kumar
+Raayan|2024|Dhanush|Dhanush, S. J. Suryah and Sundeep Kishan|A. R. Rahman
+Indian 2|2024|Shankar|Kamal Haasan, Siddharth and Kajal Aggarwal|Anirudh Ravichander
+Meiyazhagan|2024|C. Prem Kumar|Karthi and Arvind Swamy|Govind Vasantha
+Garudan|2024|R. S. Durai Senthilkumar|Soori, Sasikumar and Unni Mukundan|Yuvan Shankar Raja
+Vaazhai|2024|Mari Selvaraj|Kalaiyarasan and Nikhila Vimal|
+Lubber Pandhu|2024|Tamizharasan Pachamuthu|Harish Kalyan, Attakathi Dinesh and Sanjana Krishnamoorthy|Sean Roldan
+Captain Miller|2024|Arun Matheswaran|Dhanush, Shiva Rajkumar and Priyanka Mohan|G. V. Prakash Kumar
+Aranmanai 4|2024|Sundar C.|Sundar C., Tamannaah Bhatia and Raashii Khanna|Hiphop Tamizha
+Demonte Colony 2|2024|R. Ajay Gnanamuthu|Arulnithi and Priya Bhavani Shankar|Sam C. S.
+Star|2024|Elan|Kavin and Lal|Yuvan Shankar Raja
+Vidaamuyarchi|2025|Magizh Thirumeni|Ajith Kumar, Trisha and Arjun Sarja|Anirudh Ravichander
+Good Bad Ugly|2025|Adhik Ravichandran|Ajith Kumar and Trisha|G. V. Prakash Kumar
+Coolie|2025|Lokesh Kanagaraj|Rajinikanth, Nagarjuna and Soubin Shahir|Anirudh Ravichander
+Thug Life|2025|Mani Ratnam|Kamal Haasan and Silambarasan|A. R. Rahman
+Retro|2025|Karthik Subbaraj|Suriya and Pooja Hegde|Santhosh Narayanan
+Dragon|2025|Ashwath Marimuthu|Pradeep Ranganathan, Anupama Parameswaran and Kayadu Lohar|Leon James
+Sivappu Manjal Pachai|2019|Sasi|Siddharth and G. V. Prakash Kumar|Siddhu Kumar
+Kadaram Kondan|2019|Rajesh M. Selva|Vikram and Akshara Haasan|Ghibran
+Pizza|2012|Karthik Subbaraj|Vijay Sethupathi and Remya Nambeesan|Santhosh Narayanan
+Pa Paandi|2017|Dhanush|Rajkiran and Revathi|Sean Roldan
+Yaanai|2022|Hari|Arun Vijay and Priya Bhavani Shankar|G. V. Prakash Kumar
+Enemy|2021|Anand Shankar|Vishal and Arya|S. Thaman
+Pichaikkaran 2|2023|Vijay Antony|Vijay Antony and Kavya Thapar|Vijay Antony
+Rocky|2021|Arun Matheswaran|Vasanth Ravi and Bharathiraja|Darbuka Siva
+Custody|2023|Venkat Prabhu|Naga Chaitanya and Krithi Shetty|Ilaiyaraaja and Yuvan Shankar Raja
+Farhana|2023|Nelson Venkatesan|Aishwarya Rajesh|Justin Prabhakaran
+Vaa Vaathiyaar||Nalan Kumarasamy|Karthi and Krithi Shetty|Santhosh Narayanan
+Bison Kaalamaadan|2025|Mari Selvaraj|Dhruv Vikram and Anupama Parameswaran|Nivas K. Prasanna
+Madharaasi|2025|A. R. Murugadoss|Sivakarthikeyan, Rukmini Vasanth and Vidyut Jammwal|Anirudh Ravichander
+Tourist Family|2025|Abishan Jeevinth|Sasikumar and Simran|Sean Roldan
+Paruthi Veeran|2007|Ameer|Karthi and Priyamani|Yuvan Shankar Raja
+Angadi Theru|2010|Vasanthabalan|Mahesh and Anjali|G. V. Prakash Kumar
+Subramaniapuram|2008|M. Sasikumar|Jai, Swathi Reddy and M. Sasikumar|James Vasanthan
+Naan Kadavul|2009|Bala|Arya and Pooja Umashankar|Ilaiyaraaja
+Aadukalam|2011|Vetrimaaran|Dhanush and Taapsee Pannu|G. V. Prakash Kumar
+Vazhakku Enn 18/9|2012|Balaji Sakthivel|Sri, Urmila Mahanta and Manisha Yadav|
+Soodhu Kavvum|2013|Nalan Kumarasamy|Vijay Sethupathi and Sanchita Shetty|Santhosh Narayanan
+Jigarthanda|2014|Karthik Subbaraj|Siddharth, Bobby Simha and Lakshmi Menon|Santhosh Narayanan
+Cuckoo|2014|Raju Murugan|Dinesh and Malavika Nair|Santhosh Narayanan
+Vaayai Moodi Pesavum|2014|Balaji Mohan|Dulquer Salmaan and Nazriya Nazim|Sean Roldan
+Kaaka Muttai|2014|M. Manikandan|Vignesh and Ramesh|G. V. Prakash Kumar
+Joker|2016|Raju Murugan|Guru Somasundaram and Ramya Pandian|Sean Roldan
+Visaranai|2015|Vetrimaaran|Dinesh and Samuthirakani|G. V. Prakash Kumar
+Iraivi|2016|Karthik Subbaraj|S. J. Suryah, Vijay Sethupathi, Bobby Simha and Anjali|Santhosh Narayanan
+Metro|2016|Anand Krishnan|Shirish and Bobby Simha|Joshua Sridhar
+Merku Thodarchi Malai|2018|Lenin Bharathi|Antony|Ilaiyaraaja
+Peranbu|2019|Ram|Mammootty, Anjali and Sadhana|Yuvan Shankar Raja
+Andhaghaaram|2020|V. Vignarajan|Arjun Das and Vinoth Kishan|
+Sarpatta Parambarai|2021|Pa. Ranjith|Arya, Pasupathy and Dushara Vijayan|Santhosh Narayanan
+Koozhangal|2021|P. S. Vinothraj|Chellapandi and Karuththadaiyaan|Yuvan Shankar Raja
+Pebbles|2021|P. S. Vinothraj|Chellapandi and Karuththadaiyaan|Yuvan Shankar Raja
+Mandela|2021|Madonne Ashwin|Yogi Babu and Sheela Rajkumar|Bharath Sankar
+Semma Botha Aagathey|2018|Badri Venkatesh|Atharvaa and Mishti|Yuvan Shankar Raja
+Charlie Chaplin 2|2019|Sakthi Chidambaram|Prabhu Deva, Nikki Galrani and Adah Sharma|Amrish
+Meesaya Murukku|2017|Hiphop Tamizha Adhi|Hiphop Tamizha Adhi and Aathmika|Hiphop Tamizha
+Hero|2019|P. S. Mithran|Sivakarthikeyan, Arjun Sarja and Kalyani Priyadarshan|Yuvan Shankar Raja
+Sivaranjaniyum Innum Sila Pengalum|2017|Vasanthabalan|Parvathy Thiruvothu, Lakshmi Priyaa and Kalaiyarasan|G. V. Prakash Kumar
+Sillu Karuppatti|2019|Halitha Shameem|Samuthirakani and Sunainaa|
+Nan Sirithal|2020|Raana|Hiphop Tamizha Adhi and Aishwarya Menon|Hiphop Tamizha
+Mundasupatti|2014|Ram|Vishnu Vishal and Nandita Swetha|Sean Roldan
+Gulaebaghavali|2018|Kalyaan|Prabhu Deva, Hansika Motwani and Revathi|Vivek-Mervin
+LKG|2019|K. R. Prabhu|R. J. Balaji and Priya Anand|Leon James
+Sangathamizhan|2019|Vijay Chandar|Vijay Sethupathi and Raashii Khanna|Vivek-Mervin
+Vantha Rajavathaan Varuven|2019|Sundar C.|Silambarasan, Megha Akash and Catherine Tresa|Hiphop Tamizha

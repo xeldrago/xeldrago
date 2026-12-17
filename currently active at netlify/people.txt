@@ -1,0 +1,97 @@
+# Famous People clues for Hangman. Format: Name (must match the deck)|Hint|Clue 2|Bonus hint
+# Clues never contain the name itself.
+Rajinikanth|Tamil superstar|Known as Thalaivar; starred in Kabali, Jailer and Coolie|Born Shivaji Rao Gaekwad
+Kamal Haasan|Actor-director|Started as a child artist in Kalathur Kannamma|Starred in Vikram, Nayakan and Indian
+A.R. Rahman|Composer|Won two Oscars for Slumdog Millionaire|Nicknamed the Mozart of Madras
+Vijay|Tamil actor|Known as Thalapathy; starred in Leo, Master and Mersal|Founded the party Tamilaga Vettri Kazhagam in 2024
+Ajith Kumar|Tamil actor|Known as Thala; starred in Mankatha and Viswasam|Races cars in motorsport
+Dhanush|Actor-director|Starred in Asuran and Karnan and directed Raayan|Sang Why This Kolaveri Di
+Suriya|Tamil actor|Starred in Soorarai Pottru and Singam|Runs the production house 2D Entertainment
+Nayanthara|Actress|Called the Lady Superstar of Tamil cinema|Starred in Jawan opposite Shah Rukh Khan
+Trisha|Actress|Played Kundavai in Ponniyin Selvan|Starred in 96 opposite Vijay Sethupathi
+Vetrimaaran|Director|Directed Asuran, Visaranai and Vada Chennai|Often works with Dhanush
+Vetri Maaran|Director|Directed Asuran, Visaranai and Vada Chennai|Often works with Dhanush
+Mani Ratnam|Director|Directed Roja, Bombay and Ponniyin Selvan|Founded Madras Talkies
+Lokesh Kanagaraj|Director|Creator of a cinematic universe of Kaithi, Vikram and Leo|Directed Master and Coolie
+Simbu|Actor|Full name Silambarasan; starred in Vinnaithaandi Varuvaayaa|Son of director T. Rajendar
+Sivakarthikeyan|Actor|Started as a TV anchor; starred in Doctor and Amaran|Nicknamed SK
+Yogi Babu|Comedian|Comic actor seen in Mandela and Jailer|Known for his distinctive hairstyle
+Vijay Sethupathi|Actor|Starred in 96, Super Deluxe and Maharaja|Played the villain in Master
+Samantha|Actress|Starred in Theri, Mersal and Super Deluxe|Also known for the series The Family Man 2
+Shah Rukh Khan|Bollywood star|Known as the King of Romance|Starred in Dilwale Dulhania Le Jayenge and Jawan
+Virat Kohli|Cricketer|Former India captain nicknamed Chase Master|Plays for Royal Challengers Bengaluru
+MS Dhoni|Cricketer|Captain who led India to the 2011 World Cup|Led Chennai Super Kings to several IPL titles
+Mahendra Singh Dhoni|Cricketer|Captain who led India to the 2011 World Cup|Led Chennai Super Kings to several IPL titles
+Sarath Kumar|Actor|Played in Suryavamsam and Naattamai|Married to Radhika
+Vikram|Actor|Starred in Anniyan, I and Ponniyin Selvan|Born Kennedy John Victor
+Karthi|Actor|Starred in Paruthi Veeran, Kaithi and Ponniyin Selvan|Younger brother of Suriya
+Arya|Actor|Starred in Raja Rani and Sarpatta Parambarai|Born Jamshad Cethirakath
+Jyothika|Actress|Starred in Chandramukhi, 36 Vayadhinile and Kaathal The Core|Married to Suriya
+Nithya Menen|Actress|Starred in OK Kanmani and Thiruchitrambalam|Also a playback singer
+Aishwarya Rai|Actress|Won the Miss World title in 1994|Played Nandini in Ponniyin Selvan
+Vijay Deverakonda|Telugu actor|Rose to fame with Pelli Choopulu|Starred in Arjun Reddy
+Prabhas|Telugu actor|Starred in the Baahubali films|Known as the Rebel Star
+Yash|Kannada actor|Starred in the KGF films|Plays Rocky Bhai
+Allu Arjun|Telugu actor|Starred in Pushpa|Called Stylish Star
+Bharathiraja|Director|Directed Mudhal Mariyadhai and 16 Vayathinile|Called Imayam
+Gautham Vasudev Menon|Director|Directed Vinnaithaandi Varuvaayaa and Vettaiyaadu Vilaiyaadu|Known for stylish romances and cop films
+Selvaraghavan|Director|Directed Pudhupettai and Aayirathil Oruvan|Elder brother of Dhanush
+Pa Ranjith|Director|Directed Kabali, Kaala and Sarpatta Parambarai|Founded Neelam Productions
+Nelson Dilipkumar|Director|Directed Kolamavu Kokila, Doctor and Jailer|Known for dark comedy
+Karthik Subbaraj|Director|Directed Pizza, Jigarthanda and Petta|Also directed Mahaan
+Anirudh Ravichander|Composer|Debuted with 3 and the song Why This Kolaveri Di|Scored Jailer and Leo
+Ilaiyaraaja|Composer|Called Isaignani; has scored over a thousand films|Nominated to the Rajya Sabha in 2022
+Sid Sriram|Singer|Sang Adiye and Thalli Pogathey|Based in California, trained in Carnatic music
+Shreya Ghoshal|Singer|Playback singer known for the songs of Devdas|Born in Berhampore, West Bengal
+Sathyaraj|Actor|Played Kattappa in Baahubali|Known for villain and comic roles
+Prakash Raj|Actor|Versatile villain and character actor|Won National Awards
+Radhika Sarathkumar|Actress|Starred in Kizhakku Cheemayile|Founded Radaan Mediaworks
+Khushbu|Actress|Fans once built a temple for her|Now a politician
+Fahadh Faasil|Malayalam actor|Starred in Kumbalangi Nights and Aavesham|Also appeared in Pushpa and Vikram
+Mammootty|Malayalam actor|Mega star with three National Awards|Starred in Bheeshma Parvam and Kaathal The Core
+Mohanlal|Malayalam actor|Called the Complete Actor; starred in Drishyam and Lucifer|Directed the film Barroz
+Aditi Rao Hydari|Actress|Starred in Kaatru Veliyidai and Padmaavat|Of Hyderabadi royal descent
+Keerthy Suresh|Actress|Won a National Award for Mahanati|Daughter of a producer and an actress
+Sai Pallavi|Actress|Starred in Premam and Amaran|Trained as a doctor
+Anupama Parameswaran|Actress|Debuted in Premam|Starred in Dragon
+Rashmika Mandanna|Actress|Starred in Pushpa and Animal|Called the National Crush
+Pooja Hegde|Actress|Starred in Beast and Retro|Acted in Telugu and Hindi films too
+Sneha|Actress|Starred in Pudhupettai and Autograph|Called Punnagai Arasi
+Simran|Actress|Starred in Vaalee and Kannathil Muthamittal|Acted in Tourist Family
+Meena|Actress|Began as a child artist in Nenjangal|Starred opposite Rajinikanth in Muthu
+Napoleon|Actor|Starred in Eeramana Rojave|Former Union minister
+Vivek|Comedian|Called Chinna Kalaivanar|Padma Shri awardee
+Santhanam|Comedian|Starred in Kanna Laddu Thinna Aasaiya|Later turned hero
+Soori|Actor|Famed for his parotta comedy in Vennila Kabaddi Kuzhu|Played the lead in Viduthalai
+Bala|Director|Directed Sethu and Naan Kadavul|Known for raw realism
+Mysskin|Director|Directed Anjathe and Pisasu|Known for crime films
+Vignesh Shivan|Director|Directed Naanum Rowdy Dhaan|Married Nayanthara
+Sudha Kongara|Director|Directed Soorarai Pottru|Former assistant of Mani Ratnam
+A.R. Murugadoss|Director|Directed Ghajini and Thuppakki|Also directed Sarkar and Darbar
+Siva|Director|Directed Veeram and Viswasam|Often works with Ajith
+H. Vinoth|Director|Directed Theeran Adhigaaram Ondru, Valimai and Thunivu|Worked repeatedly with Ajith Kumar
+Venkat Prabhu|Director|Directed Mankatha and Maanaadu|Son of Gangai Amaran
+Hari|Director|Directed Saamy and Singam|Known for fast-paced action
+P.S. Mithran|Director|Directed Irumbu Thirai and Hero|Known for socially aware thrillers
+Sachin Tendulkar|Cricketer|Master Blaster with 100 international centuries|Awarded the Bharat Ratna
+Kapil Dev|Cricketer|Led India to the 1983 World Cup|Known as the Haryana Hurricane
+Virender Sehwag|Cricketer|Opener famous for two Test triple centuries|Called the Nawab of Najafgarh
+Rohit Sharma|Cricketer|India captain nicknamed Hitman|Has three ODI double centuries
+Ravindra Jadeja|Cricketer|All-rounder called Sir|Left-arm spinner
+P.T. Usha|Athlete|Queen of Indian track and field|Missed an Olympic bronze by a whisker in 1984
+Saina Nehwal|Badminton player|Won bronze at the 2012 Olympics|First Indian woman to be ranked number one in badminton
+P.V. Sindhu|Badminton player|Won silver at Rio 2016 and bronze at Tokyo 2020|World champion in 2019
+A.P.J. Abdul Kalam|President|Called the Missile Man of India|Served as the 11th President of India
+Mahatma Gandhi|Freedom fighter|Led the Salt March and the Quit India movement|Called the Father of the Nation
+Subhas Chandra Bose|Freedom fighter|Founded the Indian National Army|Gave the slogan Jai Hind
+Bharathiyar|Poet|Called Mahakavi; wrote Achamillai Achamillai|Tamil poet and freedom fighter
+C.V. Raman|Physicist|Won the 1930 Nobel Prize in Physics|Discovered the light-scattering effect named after him
+Cristiano Ronaldo|Footballer|Portuguese forward with five Ballon d'Or wins|Played for Manchester United and Real Madrid
+Lionel Messi|Footballer|Led Argentina to the 2022 World Cup|Has won eight Ballon d'Or awards
+Albert Einstein|Physicist|Developed the theory of relativity|Won the Nobel Prize in 1921
+Steve Jobs|Entrepreneur|Co-founded Apple|Launched the iPhone in 2007
+Elon Musk|Entrepreneur|Leads Tesla and SpaceX|Bought Twitter and renamed it X
+Barack Obama|Politician|44th President of the United States|First African American to hold that office
+Narendra Modi|Politician|Prime Minister of India since 2014|Born in Vadnagar, Gujarat
+Marilyn Monroe|Actress|Starred in Some Like It Hot|Hollywood icon of the 1950s
+Michael Jackson|Singer|Called the King of Pop|Released the album Thriller

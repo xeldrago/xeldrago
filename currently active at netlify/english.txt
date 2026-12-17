@@ -1,0 +1,160 @@
+# English movie clues for Hangman. Format: Title (must match the deck title)|Year|Director|Lead cast|Music
+# Ambiguous titles (several films share them) and anything I was unsure about are left out.
+Home Alone|1990|Chris Columbus|Macaulay Culkin and Joe Pesci|John Williams
+Pretty Woman|1990|Garry Marshall|Julia Roberts and Richard Gere|
+Ghost|1990|Jerry Zucker|Patrick Swayze, Demi Moore and Whoopi Goldberg|Maurice Jarre
+Goodfellas|1990|Martin Scorsese|Ray Liotta, Robert De Niro and Joe Pesci|
+Dances with Wolves|1990|Kevin Costner|Kevin Costner and Mary McDonnell|John Barry
+Terminator 2|1991|James Cameron|Arnold Schwarzenegger, Linda Hamilton and Edward Furlong|Brad Fiedel
+The Silence of the Lambs|1991|Jonathan Demme|Jodie Foster and Anthony Hopkins|Howard Shore
+Beauty and the Beast|1991|Gary Trousdale and Kirk Wise|Paige O'Hara and Robby Benson (voices)|Alan Menken
+Aladdin|1992|Ron Clements and John Musker|Scott Weinger and Robin Williams (voices)|Alan Menken
+Jurassic Park|1993|Steven Spielberg|Sam Neill, Laura Dern and Jeff Goldblum|John Williams
+Schindler's List|1993|Steven Spielberg|Liam Neeson, Ben Kingsley and Ralph Fiennes|John Williams
+Forrest Gump|1994|Robert Zemeckis|Tom Hanks and Robin Wright|Alan Silvestri
+The Lion King|1994|Roger Allers and Rob Minkoff|Matthew Broderick and Jeremy Irons (voices)|Hans Zimmer
+Pulp Fiction|1994|Quentin Tarantino|John Travolta, Samuel L. Jackson and Uma Thurman|
+The Shawshank Redemption|1994|Frank Darabont|Tim Robbins and Morgan Freeman|Thomas Newman
+Speed|1994|Jan de Bont|Keanu Reeves, Sandra Bullock and Dennis Hopper|Mark Mancina
+The Mask|1994|Chuck Russell|Jim Carrey and Cameron Diaz|Randy Edelman
+Toy Story|1995|John Lasseter|Tom Hanks and Tim Allen (voices)|Randy Newman
+Braveheart|1995|Mel Gibson|Mel Gibson and Sophie Marceau|James Horner
+Se7en|1995|David Fincher|Brad Pitt, Morgan Freeman and Kevin Spacey|Howard Shore
+Heat|1995|Michael Mann|Al Pacino and Robert De Niro|
+Casino|1995|Martin Scorsese|Robert De Niro, Sharon Stone and Joe Pesci|
+The Usual Suspects|1995|Bryan Singer|Kevin Spacey, Gabriel Byrne and Benicio del Toro|John Ottman
+Independence Day|1996|Roland Emmerich|Will Smith, Bill Pullman and Jeff Goldblum|David Arnold
+Twister|1996|Jan de Bont|Helen Hunt and Bill Paxton|Mark Mancina
+Titanic|1997|James Cameron|Leonardo DiCaprio and Kate Winslet|James Horner
+Men in Black|1997|Barry Sonnenfeld|Will Smith and Tommy Lee Jones|Danny Elfman
+Face/Off|1997|John Woo|John Travolta and Nicolas Cage|John Powell
+The Fifth Element|1997|Luc Besson|Bruce Willis, Milla Jovovich and Gary Oldman|Eric Serra
+Good Will Hunting|1997|Gus Van Sant|Matt Damon, Robin Williams and Ben Affleck|Danny Elfman
+L.A. Confidential|1997|Curtis Hanson|Kevin Spacey, Russell Crowe and Guy Pearce|Jerry Goldsmith
+The Matrix|1999|The Wachowskis|Keanu Reeves, Laurence Fishburne and Carrie-Anne Moss|Don Davis
+Fight Club|1999|David Fincher|Brad Pitt, Edward Norton and Helena Bonham Carter|The Dust Brothers
+American Beauty|1999|Sam Mendes|Kevin Spacey and Annette Bening|Thomas Newman
+The Sixth Sense|1999|M. Night Shyamalan|Bruce Willis and Haley Joel Osment|James Newton Howard
+Gladiator|2000|Ridley Scott|Russell Crowe and Joaquin Phoenix|Hans Zimmer
+Toy Story 2|1999|John Lasseter|Tom Hanks and Tim Allen (voices)|Randy Newman
+Saving Private Ryan|1998|Steven Spielberg|Tom Hanks and Matt Damon|John Williams
+The Truman Show|1998|Peter Weir|Jim Carrey and Ed Harris|Burkhard Dallwitz and Philip Glass
+Mrs Doubtfire|1993|Chris Columbus|Robin Williams and Sally Field|Howard Shore
+Groundhog Day|1993|Harold Ramis|Bill Murray and Andie MacDowell|George Fenton
+Ace Ventura|1994|Tom Shadyac|Jim Carrey|Ira Newborn
+Dumb and Dumber|1994|Peter Farrelly|Jim Carrey and Jeff Daniels|
+Liar Liar|1997|Tom Shadyac|Jim Carrey and Maura Tierney|John Debney
+Apollo 13|1995|Ron Howard|Tom Hanks, Kevin Bacon and Bill Paxton|James Horner
+Mission Impossible|1996|Brian De Palma|Tom Cruise and Jon Voight|Danny Elfman
+Rush Hour|1998|Brett Ratner|Jackie Chan and Chris Tucker|Lalo Schifrin
+Bad Boys|1995|Michael Bay|Will Smith and Martin Lawrence|
+Cast Away|2000|Robert Zemeckis|Tom Hanks and Helen Hunt|Alan Silvestri
+A Beautiful Mind|2001|Ron Howard|Russell Crowe and Jennifer Connelly|James Horner
+Catch Me If You Can|2002|Steven Spielberg|Leonardo DiCaprio and Tom Hanks|John Williams
+Bruce Almighty|2003|Tom Shadyac|Jim Carrey, Morgan Freeman and Jennifer Aniston|John Debney
+Mean Girls|2004|Mark Waters|Lindsay Lohan and Rachel McAdams|Rolfe Kent
+The Notebook|2004|Nick Cassavetes|Ryan Gosling and Rachel McAdams|Aaron Zigman
+Memento|2000|Christopher Nolan|Guy Pearce and Carrie-Anne Moss|David Julyan
+Shrek|2001|Andrew Adamson and Vicky Jenson|Mike Myers, Eddie Murphy and Cameron Diaz (voices)|Harry Gregson-Williams and John Powell
+Harry Potter and the Sorcerer's Stone|2001|Chris Columbus|Daniel Radcliffe, Rupert Grint and Emma Watson|John Williams
+The Fellowship of the Ring|2001|Peter Jackson|Elijah Wood, Ian McKellen and Viggo Mortensen|Howard Shore
+Ocean's Eleven|2001|Steven Soderbergh|George Clooney, Brad Pitt and Julia Roberts|David Holmes
+Spider-Man|2002|Sam Raimi|Tobey Maguire and Kirsten Dunst|Danny Elfman
+Finding Nemo|2003|Andrew Stanton|Albert Brooks and Ellen DeGeneres (voices)|Thomas Newman
+Kill Bill|2003|Quentin Tarantino|Uma Thurman and David Carradine|
+Pirates of the Caribbean|2003|Gore Verbinski|Johnny Depp, Orlando Bloom and Keira Knightley|Klaus Badelt
+The Incredibles|2004|Brad Bird|Craig T. Nelson and Holly Hunter (voices)|Michael Giacchino
+The Departed|2006|Martin Scorsese|Leonardo DiCaprio, Matt Damon and Jack Nicholson|Howard Shore
+The Prestige|2006|Christopher Nolan|Hugh Jackman and Christian Bale|David Julyan
+Casino Royale|2006|Martin Campbell|Daniel Craig and Eva Green|David Arnold
+The Dark Knight|2008|Christopher Nolan|Christian Bale, Heath Ledger and Aaron Eckhart|Hans Zimmer and James Newton Howard
+WALL-E|2008|Andrew Stanton|Ben Burtt and Elissa Knight (voices)|Thomas Newman
+Slumdog Millionaire|2008|Danny Boyle|Dev Patel and Freida Pinto|A. R. Rahman
+Avatar|2009|James Cameron|Sam Worthington, Zoe Saldana and Sigourney Weaver|James Horner
+Inception|2010|Christopher Nolan|Leonardo DiCaprio, Joseph Gordon-Levitt and Elliot Page|Hans Zimmer
+The Social Network|2010|David Fincher|Jesse Eisenberg and Andrew Garfield|Trent Reznor and Atticus Ross
+Toy Story 3|2010|Lee Unkrich|Tom Hanks and Tim Allen (voices)|Randy Newman
+Black Swan|2010|Darren Aronofsky|Natalie Portman and Mila Kunis|Clint Mansell
+The King's Speech|2010|Tom Hooper|Colin Firth and Geoffrey Rush|Alexandre Desplat
+The Avengers|2012|Joss Whedon|Robert Downey Jr., Chris Evans and Scarlett Johansson|Alan Silvestri
+Django Unchained|2012|Quentin Tarantino|Jamie Foxx, Christoph Waltz and Leonardo DiCaprio|
+Life of Pi|2012|Ang Lee|Suraj Sharma and Irrfan Khan|Mychael Danna
+Gravity|2013|Alfonso Cuaron|Sandra Bullock and George Clooney|Steven Price
+Interstellar|2014|Christopher Nolan|Matthew McConaughey, Anne Hathaway and Jessica Chastain|Hans Zimmer
+Whiplash|2014|Damien Chazelle|Miles Teller and J. K. Simmons|Justin Hurwitz
+Mad Max: Fury Road|2015|George Miller|Tom Hardy and Charlize Theron|Junkie XL
+The Martian|2015|Ridley Scott|Matt Damon and Jessica Chastain|Harry Gregson-Williams
+La La Land|2016|Damien Chazelle|Ryan Gosling and Emma Stone|Justin Hurwitz
+Get Out|2017|Jordan Peele|Daniel Kaluuya and Allison Williams|Michael Abels
+Black Panther|2018|Ryan Coogler|Chadwick Boseman and Michael B. Jordan|Ludwig Goransson
+Parasite|2019|Bong Joon-ho|Song Kang-ho and Choi Woo-shik|Jung Jae-il
+Joker|2019|Todd Phillips|Joaquin Phoenix and Robert De Niro|Hildur Gudnadottir
+1917|2019|Sam Mendes|George MacKay and Dean-Charles Chapman|Thomas Newman
+Tenet|2020|Christopher Nolan|John David Washington and Robert Pattinson|Ludwig Goransson
+Dune|2021|Denis Villeneuve|Timothee Chalamet and Zendaya|Hans Zimmer
+Top Gun: Maverick|2022|Joseph Kosinski|Tom Cruise and Miles Teller|Harold Faltermeyer, Lorne Balfe and Hans Zimmer
+Oppenheimer|2023|Christopher Nolan|Cillian Murphy and Emily Blunt|Ludwig Goransson
+Barbie|2023|Greta Gerwig|Margot Robbie and Ryan Gosling|Mark Ronson and Andrew Wyatt
+Everything Everywhere All at Once|2022|Daniel Kwan and Daniel Scheinert|Michelle Yeoh and Ke Huy Quan|Son Lux
+Avatar: The Way of Water|2022|James Cameron|Sam Worthington and Zoe Saldana|Simon Franglen
+Spider-Man: No Way Home|2021|Jon Watts|Tom Holland, Zendaya and Benedict Cumberbatch|Michael Giacchino
+Avengers: Endgame|2019|Anthony and Joe Russo|Robert Downey Jr., Chris Evans and Scarlett Johansson|Alan Silvestri
+Avengers: Infinity War|2018|Anthony and Joe Russo|Robert Downey Jr., Josh Brolin and Chris Hemsworth|Alan Silvestri
+Frozen|2013|Chris Buck and Jennifer Lee|Kristen Bell and Idina Menzel (voices)|Christophe Beck
+Up|2009|Pete Docter|Ed Asner and Jordan Nagai (voices)|Michael Giacchino
+Coco|2017|Lee Unkrich|Anthony Gonzalez and Gael Garcia Bernal (voices)|Michael Giacchino
+Inside Out|2015|Pete Docter|Amy Poehler and Phyllis Smith (voices)|Michael Giacchino
+Zootopia|2016|Byron Howard and Rich Moore|Ginnifer Goodwin and Jason Bateman (voices)|Michael Giacchino
+Ratatouille|2007|Brad Bird|Patton Oswalt (voice)|Michael Giacchino
+Monsters, Inc.|2001|Pete Docter|Billy Crystal and John Goodman (voices)|Randy Newman
+Shrek 2|2004|Andrew Adamson|Mike Myers, Eddie Murphy and Cameron Diaz (voices)|Harry Gregson-Williams
+Madagascar|2005|Eric Darnell and Tom McGrath|Ben Stiller, Chris Rock and David Schwimmer (voices)|Hans Zimmer
+Kung Fu Panda|2008|Mark Osborne and John Stevenson|Jack Black and Dustin Hoffman (voices)|Hans Zimmer and John Powell
+How to Train Your Dragon|2010|Chris Sanders and Dean DeBlois|Jay Baruchel and Gerard Butler (voices)|John Powell
+Despicable Me|2010|Pierre Coffin and Chris Renaud|Steve Carell (voice)|Heitor Pereira and Pharrell Williams
+Minions|2015|Kyle Balda and Pierre Coffin|Sandra Bullock and Jon Hamm (voices)|Heitor Pereira
+Superbad|2007|Greg Mottola|Jonah Hill and Michael Cera|
+The Hangover|2009|Todd Phillips|Bradley Cooper, Ed Helms and Zach Galifianakis|Christophe Beck
+Bridesmaids|2011|Paul Feig|Kristen Wiig and Maya Rudolph|Michael Andrews
+Iron Man|2008|Jon Favreau|Robert Downey Jr. and Gwyneth Paltrow|Ramin Djawadi
+Thor|2011|Kenneth Branagh|Chris Hemsworth and Tom Hiddleston|Patrick Doyle
+Captain America|2011|Joe Johnston|Chris Evans and Hayley Atwell|Alan Silvestri
+Guardians of the Galaxy|2014|James Gunn|Chris Pratt and Zoe Saldana|Tyler Bates
+Deadpool|2016|Tim Miller|Ryan Reynolds and Morena Baccarin|Junkie XL
+Logan|2017|James Mangold|Hugh Jackman and Patrick Stewart|Marco Beltrami
+Wonder Woman|2017|Patty Jenkins|Gal Gadot and Chris Pine|Rupert Gregson-Williams
+Aquaman|2018|James Wan|Jason Momoa and Amber Heard|Rupert Gregson-Williams
+Fast Five|2011|Justin Lin|Vin Diesel and Paul Walker|Brian Tyler
+Furious 7|2015|James Wan|Vin Diesel, Paul Walker and Dwayne Johnson|Brian Tyler
+John Wick|2014|Chad Stahelski|Keanu Reeves|Tyler Bates and Joel J. Richard
+Skyfall|2012|Sam Mendes|Daniel Craig and Javier Bardem|Thomas Newman
+No Time to Die|2021|Cary Joji Fukunaga|Daniel Craig and Rami Malek|Hans Zimmer
+Spectre|2015|Sam Mendes|Daniel Craig and Christoph Waltz|Thomas Newman
+Pacific Rim|2013|Guillermo del Toro|Charlie Hunnam and Idris Elba|Ramin Djawadi
+Edge of Tomorrow|2014|Doug Liman|Tom Cruise and Emily Blunt|Christophe Beck
+Now You See Me|2013|Louis Leterrier|Jesse Eisenberg, Mark Ruffalo and Woody Harrelson|Brian Tyler
+The Conjuring|2013|James Wan|Vera Farmiga and Patrick Wilson|Joseph Bishara
+Insidious|2010|James Wan|Patrick Wilson and Rose Byrne|Joseph Bishara
+It|2017|Andy Muschietti|Bill Skarsgard and Jaeden Martell|Benjamin Wallfisch
+A Quiet Place|2018|John Krasinski|Emily Blunt and John Krasinski|Marco Beltrami
+Hereditary|2018|Ari Aster|Toni Collette and Alex Wolff|Colin Stetson
+Us|2019|Jordan Peele|Lupita Nyong'o and Winston Duke|Michael Abels
+Knives Out|2019|Rian Johnson|Daniel Craig, Ana de Armas and Chris Evans|Nathan Johnson
+Ford v Ferrari|2019|James Mangold|Matt Damon and Christian Bale|Marco Beltrami and Buck Sanders
+Bohemian Rhapsody|2018|Bryan Singer|Rami Malek|
+Rocketman|2019|Dexter Fletcher|Taron Egerton|Matthew Margeson
+The Wolf of Wall Street|2013|Martin Scorsese|Leonardo DiCaprio, Jonah Hill and Margot Robbie|
+Gone Girl|2014|David Fincher|Ben Affleck and Rosamund Pike|Trent Reznor and Atticus Ross
+Shutter Island|2010|Martin Scorsese|Leonardo DiCaprio and Mark Ruffalo|
+Zodiac|2007|David Fincher|Jake Gyllenhaal, Mark Ruffalo and Robert Downey Jr.|David Shire
+No Country for Old Men|2007|Joel and Ethan Coen|Javier Bardem, Josh Brolin and Tommy Lee Jones|Carter Burwell
+There Will Be Blood|2007|Paul Thomas Anderson|Daniel Day-Lewis and Paul Dano|Jonny Greenwood
+The Revenant|2015|Alejandro G. Inarritu|Leonardo DiCaprio and Tom Hardy|Ryuichi Sakamoto, Alva Noto and Bryce Dessner
+Mission: Impossible - Fallout|2018|Christopher McQuarrie|Tom Cruise, Henry Cavill and Rebecca Ferguson|Lorne Balfe
+Deadpool & Wolverine|2024|Shawn Levy|Ryan Reynolds and Hugh Jackman|Rob Simonsen
+Inside Out 2|2024|Kelsey Mann|Amy Poehler and Maya Hawke (voices)|Andrea Datzman
+Wicked|2024|Jon M. Chu|Cynthia Erivo and Ariana Grande|John Powell and Stephen Schwartz
+Gladiator II|2024|Ridley Scott|Paul Mescal and Denzel Washington|Harry Gregson-Williams
+The Batman|2022|Matt Reeves|Robert Pattinson and Zoe Kravitz|Michael Giacchino
+Doctor Strange|2016|Scott Derrickson|Benedict Cumberbatch and Tilda Swinton|Michael Giacchino
+Shang-Chi|2021|Destin Daniel Cretton|Simu Liu and Awkwafina|Joel P. West

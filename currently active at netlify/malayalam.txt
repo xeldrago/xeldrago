@@ -1,0 +1,117 @@
+# Malayalam film clues for Hangman. Format: Title (must match the deck title)|Year|Director|Lead cast|Music director
+# Only facts I am confident of are included; uncertain titles keep the plain deck clue.
+Premam|2015|Alphonse Puthren|Nivin Pauly, Sai Pallavi and Madonna Sebastian|Rajesh Murugesan
+Charlie|2015|Martin Prakkat|Dulquer Salmaan and Parvathy Thiruvothu|Gopi Sundar
+Ennu Ninte Moideen|2015|R. S. Vimal|Prithviraj Sukumaran and Parvathy Thiruvothu|M. Jayachandran
+Pathemari|2015|Salim Ahamed|Mammootty|Bijibal
+Kammatipaadam|2016|Rajeev Ravi|Dulquer Salmaan, Vinayakan and Manikandan R. Achari|
+Action Hero Biju|2016|Abrid Shine|Nivin Pauly and Anu Emmanuel|Jerry Amaldev
+Maheshinte Prathikaaram|2016|Dileesh Pothan|Fahadh Faasil and Aparna Balamurali|Bijibal
+Kali|2016|Sameer Thahir|Dulquer Salmaan and Sai Pallavi|Gopi Sundar
+Oppam|2016|Priyadarshan|Mohanlal and Samuthirakani|
+Pulimurugan|2016|Vysakh|Mohanlal and Kamalinee Mukherjee|Gopi Sundar
+Angamaly Diaries|2017|Lijo Jose Pellissery|Antony Varghese and Reshma Rajan|Prashant Pillai
+Thondimuthalum Driksakshiyum|2017|Dileesh Pothan|Suraj Venjaramoodu and Fahadh Faasil|Bijibal
+Take Off|2017|Mahesh Narayanan|Parvathy Thiruvothu, Kunchacko Boban and Fahadh Faasil|Shaan Rahman
+Godha|2017|Basil Joseph|Tovino Thomas and Wamiqa Gabbi|Shaan Rahman
+Mayaanadhi|2017|Aashiq Abu|Tovino Thomas and Aishwarya Lekshmi|Rex Vijayan
+Sudani from Nigeria|2018|Zakariya Mohammed|Soubin Shahir and Samuel Abiola Robinson|Rex Vijayan
+Varathan|2018|Amal Neerad|Fahadh Faasil and Aishwarya Lekshmi|Sushin Shyam
+Ee.Ma.Yau|2018|Lijo Jose Pellissery|Chemban Vinod Jose and Vinayakan|Prashant Pillai
+Koode|2018|Anjali Menon|Prithviraj Sukumaran, Nazriya Nazim and Parvathy Thiruvothu|Raghu Dixit
+Njan Prakashan|2018|Sathyan Anthikad|Fahadh Faasil|Shaan Rahman
+Kumbalangi Nights|2019|Madhu C. Narayanan|Soubin Shahir, Shane Nigam, Sreenath Bhasi and Fahadh Faasil|Sushin Shyam
+Uyare|2019|Manu Ashokan|Parvathy Thiruvothu, Tovino Thomas and Asif Ali|Gopi Sundar
+Virus|2019|Aashiq Abu|Parvathy Thiruvothu, Tovino Thomas and Rima Kallingal|Sushin Shyam
+Lucifer|2019|Prithviraj Sukumaran|Mohanlal, Manju Warrier and Vivek Oberoi|Deepak Dev
+Jallikattu|2019|Lijo Jose Pellissery|Antony Varghese and Chemban Vinod Jose|Prashant Pillai
+Driving License|2019|Jean Paul Lal|Prithviraj Sukumaran and Suraj Venjaramoodu|
+Android Kunjappan|2019|Ratheesh Balakrishnan Poduval|Soubin Shahir and Suraj Venjaramoodu|Bijibal
+Ayyappanum Koshiyum|2020|Sachy|Prithviraj Sukumaran and Biju Menon|Jakes Bejoy
+Anjaam Pathira|2020|Midhun Manuel Thomas|Kunchacko Boban|Sushin Shyam
+Helen|2019|Mathukutty Xavier|Anna Ben|Shaan Rahman
+Trance|2020|Anwar Rasheed|Fahadh Faasil and Nazriya Nazim|
+Sufiyum Sujathayum|2020|Naranipuzha Shanavas|Jayasurya and Aditi Rao Hydari|M. Jayachandran
+Kappela|2020|Muhammad Musthafa|Anna Ben and Roshan Mathew|Sushin Shyam
+Drishyam 2|2021|Jeethu Joseph|Mohanlal and Meena|Anil Johnson
+Joji|2021|Dileesh Pothan|Fahadh Faasil|Justin Varghese
+Minnal Murali|2021|Basil Joseph|Tovino Thomas and Guru Somasundaram|Sushin Shyam and Shaan Rahman
+Nayattu|2021|Martin Prakkat|Kunchacko Boban, Joju George and Nimisha Sajayan|Vishnu Vijay
+The Great Indian Kitchen|2021|Jeo Baby|Nimisha Sajayan and Suraj Venjaramoodu|
+Malik|2021|Mahesh Narayanan|Fahadh Faasil and Nimisha Sajayan|Sushin Shyam
+Home|2021|Rojin Thomas|Indrans, Sreenath Bhasi and Manju Pillai|Rahul Subrahmanian
+Kurup|2021|Srinath Rajendran|Dulquer Salmaan|Sushin Shyam
+Aarkkariyam|2021|Sanu John Varghese|Biju Menon and Parvathy Thiruvothu|
+Bheeshma Parvam|2022|Amal Neerad|Mammootty|Sushin Shyam
+Puzhu|2022|Ratheena|Mammootty and Parvathy Thiruvothu|Jakes Bejoy
+Hridayam|2022|Vineeth Sreenivasan|Pranav Mohanlal, Kalyani Priyadarshan and Darshana Rajendran|Hesham Abdul Wahab
+Jana Gana Mana|2022|Dijo Jose Antony|Prithviraj Sukumaran and Suraj Venjaramoodu|Jakes Bejoy
+Kaduva|2022|Shaji Kailas|Prithviraj Sukumaran|Jakes Bejoy
+Thallumaala|2022|Khalid Rahman|Tovino Thomas and Kalyani Priyadarshan|Vishnu Vijay
+Saudi Vellakka|2022|Tharun Moorthy|Devi Varma and Lal|
+Romancham|2023|Jithu Madhavan|Soubin Shahir and Arjun Ashokan|Sushin Shyam
+2018|2023|Jude Anthany Joseph|Tovino Thomas, Asif Ali and Kunchacko Boban|Nobin Paul
+Iratta|2023|Rohit M. G. Krishnan|Joju George|Jakes Bejoy
+Kaathal The Core|2023|Jeo Baby|Mammootty and Jyothika|Mathews Pulickan
+Kannur Squad|2023|Roby Varghese Raj|Mammootty|Sushin Shyam
+Nanpakal Nerathu Mayakkam|2023|Lijo Jose Pellissery|Mammootty|
+Falimy|2023|Nithish Sahadev|Basil Joseph and Jagadish|Vishnu Vijay
+Manjummel Boys|2024|Chidambaram|Soubin Shahir, Sreenath Bhasi and Ganapathi|Sushin Shyam
+Premalu|2024|Girish A. D.|Naslen and Mamitha Baiju|Vishnu Vijay
+Bramayugam|2024|Rahul Sadasivan|Mammootty, Arjun Ashokan and Sidharth Bharathan|Christo Xavier
+Aavesham|2024|Jithu Madhavan|Fahadh Faasil|Sushin Shyam
+Aadujeevitham|2024|Blessy|Prithviraj Sukumaran and Amala Paul|A. R. Rahman
+Turbo|2024|Vysakh|Mammootty|Justin Varghese
+Guruvayoor Ambalanadayil|2024|Vipin Das|Prithviraj Sukumaran and Basil Joseph|Ankit Menon
+Ullozhukku|2024|Christo Tomy|Parvathy Thiruvothu and Urvashi|Sushin Shyam
+Kishkindha Kaandam|2024|Dinjith Ayyathan|Asif Ali and Aparna Balamurali|Mujeeb Majeed
+ARM|2024|Jithin Lal|Tovino Thomas and Krithi Shetty|Dhibu Ninan Thomas
+Ajayante Randam Moshanam|2024|Jithin Lal|Tovino Thomas and Krithi Shetty|Dhibu Ninan Thomas
+Marco|2024|Haneef Adeni|Unni Mukundan|Ravi Basrur
+Rekhachithram|2025|Jofin T. Chacko|Asif Ali and Anaswara Rajan|Mujeeb Majeed
+Officer on Duty|2025|Jithu Ashraf|Kunchacko Boban and Priyamani|Christo Xavier
+Ponman|2025|Jothish Shankar|Basil Joseph and Sajin Gopu|Justin Varghese
+L2 Empuraan|2025|Prithviraj Sukumaran|Mohanlal, Prithviraj Sukumaran and Tovino Thomas|Deepak Dev
+Thudarum|2025|Tharun Moorthy|Mohanlal and Shobana|Jakes Bejoy
+Hridayapoorvam|2025|Sathyan Anthikad|Mohanlal and Malavika Mohanan|Justin Prabhakaran
+Lokah Chapter 1 Chandra|2025|Dominic Arun|Kalyani Priyadarshan and Naslen|Jakes Bejoy
+Malaikottai Vaaliban|2024|Lijo Jose Pellissery|Mohanlal|Prashant Pillai
+Bougainvillea|2024|Amal Neerad|Kunchacko Boban, Jyothirmayi and Fahadh Faasil|Sushin Shyam
+Sookshmadarshini|2024|M. C. Jithin|Nazriya Nazim and Basil Joseph|Christo Xavier
+Varshangalkku Shesham|2024|Vineeth Sreenivasan|Pranav Mohanlal, Dhyan Sreenivasan, Nivin Pauly and Kalyani Priyadarshan|Amrit Ramnath
+Anweshippin Kandethum|2024|Darwin Kuriakose|Tovino Thomas|Santhosh Narayanan
+Abraham Ozler|2024|Midhun Manuel Thomas|Jayaram and Mammootty|Midhun Mukundan
+Nadikar|2024|Lal Jr.|Tovino Thomas|
+Jaya Jaya Jaya Jaya Hey|2022|Vipin Das|Basil Joseph and Darshana Rajendran|Ankit Menon
+Palthu Janwar|2022|Sangeeth P. Rajan|Basil Joseph|Justin Varghese
+Oru Adaar Love|2019|Omar Lulu|Priya Prakash Varrier and Roshan Abdul Rahoof|Shaan Rahman
+Parava|2017|Soubin Shahir|Shane Nigam and Dulquer Salmaan|Rex Vijayan
+Ezra|2017|Jay K.|Prithviraj Sukumaran and Priya Anand|Rahul Raj
+Kayamkulam Kochunni|2018|Rosshan Andrrews|Nivin Pauly and Mohanlal|Gopi Sundar
+Unda|2019|Khalid Rahman|Mammootty|Prashant Pillai
+Ishq|2019|Anuraj Manohar|Shane Nigam and Ann Sheetal|Jakes Bejoy
+Varane Avashyamund|2020|Anoop Sathyan|Suresh Gopi, Shobana, Dulquer Salmaan and Kalyani Priyadarshan|Alphons Joseph
+Kuruthi|2021|Manu Warrier|Prithviraj Sukumaran and Roshan Mathew|Jakes Bejoy
+Meppadiyan|2022|Vishnu Mohan|Unni Mukundan|Rahul Subrahmanian
+Vellam|2021|Prajesh Sen|Jayasurya|Bijibal
+Jan.E.Man|2021|Chidambaram|Basil Joseph and Balu Varghese|Bijibal
+Mahaveeryar|2022|Abrid Shine|Nivin Pauly and Asif Ali|Ishaan Chhabra
+Nna Thaan Case Kodu|2022|Ratheesh Balakrishnan Poduval|Kunchacko Boban|Dawn Vincent
+Paappan|2022|Joshiy|Suresh Gopi|Jakes Bejoy
+Pada|2022|Kamal K. M.|Vinayakan, Joju George and Kunchacko Boban|Vishnu Vijay
+Kooman|2022|Jeethu Joseph|Asif Ali|Vishnu Shyam
+Neelavelicham|2023|Aashiq Abu|Tovino Thomas and Roshan Mathew|Bijibal
+RDX|2023|Nahas Hidayath|Shane Nigam, Antony Varghese and Neeraj Madhav|Sam C. S.
+Kaapa|2022|Shaji Kailas|Prithviraj Sukumaran|Jakes Bejoy
+Jacobinte Swargarajyam|2016|Vineeth Sreenivasan|Nivin Pauly and Renji Panicker|Shaan Rahman
+Oru Vadakkan Selfie|2015|G. Prajith|Nivin Pauly and Manjima Mohan|Shaan Rahman
+Carbon|2018|Venu|Fahadh Faasil and Mamta Mohandas|Vishal Bhardwaj
+Aadu 2|2017|Midhun Manuel Thomas|Jayasurya|Shaan Rahman
+Njandukalude Naattil Oridavela|2017|Althaf Salim|Nivin Pauly and Lal|
+Sara's|2021|Jude Anthany Joseph|Anna Ben and Sunny Wayne|Shaan Rahman
+Marakkar|2021|Priyadarshan|Mohanlal|Ronnie Raphael
+Bro Daddy|2022|Prithviraj Sukumaran|Mohanlal, Prithviraj Sukumaran, Meena and Kalyani Priyadarshan|Deepak Dev
+Nizhal|2021|Appu N. Bhattathiri|Kunchacko Boban and Nayanthara|Sooraj S. Kurup
+Vaashi|2022|Vishnu G. Raghav|Tovino Thomas and Keerthy Suresh|Kailas Menon
+Jo and Jo|2022|Arun D. Jose|Nikhila Vimal and Naslen|Govind Vasantha
+Ela Veezha Poonchira|2022|Shahi Kabir|Soubin Shahir and Sudhi Koppa|Anil Johnson

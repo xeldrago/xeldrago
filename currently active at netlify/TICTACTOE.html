@@ -3,14 +3,10 @@
 <a href="index.html"
   style="position:fixed;bottom:20px;right:20px;padding:15px 20px;background:linear-gradient(135deg,#002fff 0%,#05cdff 100%);color:#ffffff;border:none;border-radius:50%;font-size:1.2rem;cursor:pointer;box-shadow:0 4px 15px rgba(0,0,0,0.2);transition:all 0.3s ease;z-index:100;text-decoration:none;display:inline-block;text-align:center;width:60px;height:60px;line-height:30px;font-size:24px"
   title="Home">⌂</a>
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Enhanced Tic Tac Toe - XELDRAGO</title>
-  <link rel="icon" href="media/images/logo.jpg" type="image/x-icon">
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <style>
     * {
@@ -196,6 +192,11 @@
       box-shadow: 0 0 0 3px gold inset;
     }
 
+    .cell.move-hint {
+      background-color: rgba(76, 175, 80, 0.3);
+      box-shadow: 0 0 0 2px rgba(76, 175, 80, 0.9) inset;
+    }
+
     .winning-cell {
       background-color: rgba(76, 175, 80, 0.3);
       animation: pulse 1s infinite;
@@ -298,43 +299,43 @@
         padding: 8px 16px;
         font-size: 0.9rem;
       }
-
       .blue-gradient {
-        background: linear-gradient(to right, #2563eb, #4f46e5);
-      }
+  background: linear-gradient(to right, #2563eb, #4f46e5);
+}
 
-      .blue-gradient:hover {
-        background: linear-gradient(to right, #1d4ed8, #4338ca);
-      }
+    .blue-gradient:hover {
+  background: linear-gradient(to right, #1d4ed8, #4338ca);
+}
     }
+    
+.link-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  border-radius: 8px;
+  color: white;
+  font-weight: 700;
+  transition: all 0.3s;
+}
 
-    .link-button {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 12px 24px;
-      border-radius: 8px;
-      color: white;
-      font-weight: 700;
-      transition: all 0.3s;
-    }
+.link-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
 
-    .link-button:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
-    }
+.link-button span {
+  margin-right: 8px;
+}
 
-    .link-button span {
-      margin-right: 8px;
-    }
+.blue-btn {
+  background-color: #2563eb;
+}
 
-    .blue-btn {
-      background-color: #2563eb;
-    }
+.blue-btn:hover {
+  background-color: #ffffff;
+}
 
-    .blue-btn:hover {
-      background-color: #ffffff;
-    }
   </style>
 </head>
 
@@ -342,7 +343,7 @@
   <div class="header">
     <div class="logo-container">
       <img src="media/images/logo.jpg" alt="XELDRAGO Logo" class="logo">
-
+      
       <h1>Enhanced Tic Tac Toe</h1>
     </div>
     <p class="subtitle">A XELDRAGO Creation - Play with different grid sizes!</p>
@@ -357,6 +358,11 @@
       </a>
       <button class="btn active" id="mode-classic">Classic</button>
       <button class="btn" id="mode-never-ends">♾️ Never Ends</button>
+    </div>
+
+    <div class="controls" id="submode-row" style="display: none;">
+      <button class="btn active" id="sub-pick">🖐️ Pick &amp; Place</button>
+      <button class="btn" id="sub-slide">➡️ Slide</button>
     </div>
 
     <div class="controls">
@@ -411,27 +417,20 @@
 
   <div class="instructions">
     <h3>How to Play</h3>
-    <p><strong>Classic Mode - 3×3 Grid:</strong> Get 3 of your marks in a row (horizontally, vertically, or diagonally)
-      to win.</p>
-    <p><strong>Classic Mode - 5×5 & 7×7 Grids:</strong> Get 4 of your marks in a row (horizontally, vertically, or
-      diagonally) to win.
+    <p><strong>Classic Mode - 3×3 Grid:</strong> Get 3 of your marks in a row (horizontally, vertically, or diagonally) to win.</p>
+    <p><strong>Classic Mode - 5×5 & 7×7 Grids:</strong> Get 4 of your marks in a row (horizontally, vertically, or diagonally) to win.
     </p>
-    <p><strong>♾️ Never Ends Mode:</strong> No draws, ever. Each player only gets a limited number of pieces to place -
-      exactly as many as needed to form a winning line (3 pieces each on 3×3, 4 pieces each on 5×5 and 7×7). Since your
-      pieces are always fewer than the empty cells, the board can never fill up completely.</p>
-    <p>Place your pieces one at a time, taking turns. Once <em>both</em> players have placed all their pieces, the
-      <strong>Movement Phase</strong> begins: instead of placing new marks, click one of your own pieces to select it
-      (it glows gold), then click any empty cell to slide it there. Keep sliding pieces on your turn until someone lines
-      up 3 (or 4) in a row - the game literally cannot end in a draw.</p>
-    <p>Player X always starts first. Click on any empty cell to place your mark. Use <strong>Undo</strong> to take back
-      the last move in either mode.</p>
-    <a href="https://toytheater.com/category/games/" target="_blank" rel="noopener noreferrer"
-      class="link-button blue-gradient">
+    <p><strong>♾️ Never Ends Mode:</strong> No draws, ever. Each player only gets a limited number of pieces to place - exactly as many as needed to form a winning line (3 pieces each on 3×3, 4 pieces each on 5×5 and 7×7). Since your pieces are always fewer than the empty cells, the board can never fill up completely.</p>
+    <p>Place your pieces one at a time, taking turns. Once <em>both</em> players have placed all their pieces, the movement phase begins. Pick a sub-mode:</p>
+    <p><strong>🖐️ Pick &amp; Place:</strong> click one of your own pieces (it glows gold), then click <em>any</em> empty cell - the piece jumps there.</p>
+    <p><strong>➡️ Slide:</strong> a real slide - click your piece, then click a green-highlighted empty cell right next to it (one step up, down, left or right). No jumping! If all of your pieces are boxed in, you miss a turn. Either way the game cannot end in a draw.</p>
+    <p>Player X always starts first. Click on any empty cell to place your mark. Use <strong>Undo</strong> to take back the last move in either mode.</p>
+    <a href="https://toytheater.com/category/games/" target="_blank" rel="noopener noreferrer" class="link-button blue-gradient">
       <span>More fun games such as above</span>
       <i class="fas fa-arrow-right"></i>
     </a>
-  </div>
-  </div>
+    </div>
+    </div>
 
   </div>
 
@@ -454,6 +453,7 @@
     let piecesRemaining = { X: 0, O: 0 };
     let phase = 'placing'; // 'placing' or 'moving'
     let selectedCell = null; // {row, col} of the currently selected piece to move
+    let subMode = 'pick'; // Never Ends movement style: 'pick' (jump anywhere) or 'slide' (adjacent only)
 
     // DOM elements
     const gameBoardElement = document.getElementById('game-board');
@@ -473,6 +473,9 @@
     const phaseLabelElement = document.getElementById('phase-label');
     const xPiecesElement = document.getElementById('x-pieces');
     const oPiecesElement = document.getElementById('o-pieces');
+    const submodeRow = document.getElementById('submode-row');
+    const subPickButton = document.getElementById('sub-pick');
+    const subSlideButton = document.getElementById('sub-slide');
 
     // Initialize the game
     function initGame() {
@@ -511,7 +514,7 @@
       const cell = gameBoardElement.children[idx];
       if (!cell) return;
       cell.textContent = val;
-      cell.classList.remove('x', 'o', 'selected', 'winning-cell');
+      cell.classList.remove('x', 'o', 'selected', 'winning-cell', 'move-hint');
       if (val === 'X') cell.classList.add('x');
       if (val === 'O') cell.classList.add('o');
     }
@@ -581,6 +584,8 @@
         updatePhaseLabel();
       } else {
         // Movement phase
+        const target = gameBoard[row][col];
+
         if (selectedCell) {
           const { row: sr, col: sc } = selectedCell;
 
@@ -589,48 +594,109 @@
             return;
           }
 
-          if (gameBoard[row][col] === '') {
-            gameBoard[sr][sc] = '';
-            updateCellDisplay(sr, sc, '');
-            gameBoard[row][col] = currentPlayer;
-            updateCellDisplay(row, col, currentPlayer);
-
-            const action = { type: 'ne-move', fromRow: sr, fromCol: sc, toRow: row, toCol: col, player: currentPlayer };
-            moveHistory.push(action);
-            clearSelection();
-
-            if (checkWinner(row, col)) {
-              action.wasWin = true;
-              endGame(`${currentPlayer} Wins!`);
-              highlightWinningCells();
-              updateWins();
+          if (target === '') {
+            if (subMode === 'slide' && !isAdjacent(sr, sc, row, col)) {
+              showHint('Slide mode: a piece can only move one step up, down, left or right.');
               return;
             }
-
-            switchPlayer();
-          } else if (gameBoard[row][col] === currentPlayer) {
-            selectCell(row, col);
+            performMove(sr, sc, row, col);
+          } else if (target === currentPlayer) {
+            trySelect(row, col);
           }
           // clicking the opponent's piece while one is selected: ignore
-        } else if (gameBoard[row][col] === currentPlayer) {
-          selectCell(row, col);
+        } else if (target === currentPlayer) {
+          trySelect(row, col);
         }
       }
+    }
+
+    // Move a piece (used by both Pick & Place and Slide)
+    function performMove(sr, sc, row, col) {
+      gameBoard[sr][sc] = '';
+      updateCellDisplay(sr, sc, '');
+      gameBoard[row][col] = currentPlayer;
+      updateCellDisplay(row, col, currentPlayer);
+
+      const action = { type: 'ne-move', fromRow: sr, fromCol: sc, toRow: row, toCol: col, player: currentPlayer };
+      moveHistory.push(action);
+      clearSelection();
+      showHint('');
+
+      if (checkWinner(row, col)) {
+        action.wasWin = true;
+        endGame(`${currentPlayer} Wins!`);
+        highlightWinningCells();
+        updateWins();
+        return;
+      }
+
+      switchPlayer();
+
+      // Slide mode: a fully boxed-in player misses their turn
+      if (subMode === 'slide' && !hasLegalSlide(currentPlayer)) {
+        const blocked = currentPlayer;
+        switchPlayer();
+        showHint(`Player ${blocked} is boxed in and misses a turn - Player ${currentPlayer} plays again.`);
+      }
+    }
+
+    function trySelect(row, col) {
+      if (subMode === 'slide' && !hasAdjacentEmpty(row, col)) {
+        showHint('That piece is boxed in - pick another one.');
+        return;
+      }
+      showHint('');
+      selectCell(row, col);
+    }
+
+    function isAdjacent(r1, c1, r2, c2) {
+      return Math.abs(r1 - r2) + Math.abs(c1 - c2) === 1; // sides only, no diagonals
+    }
+
+    function hasAdjacentEmpty(row, col) {
+      const dirs = [[1, 0], [-1, 0], [0, 1], [0, -1]];
+      return dirs.some(([dr, dc]) => {
+        const r = row + dr, c = col + dc;
+        return r >= 0 && r < boardSize && c >= 0 && c < boardSize && gameBoard[r][c] === '';
+      });
+    }
+
+    function hasLegalSlide(player) {
+      for (let i = 0; i < boardSize; i++) {
+        for (let j = 0; j < boardSize; j++) {
+          if (gameBoard[i][j] === player && hasAdjacentEmpty(i, j)) return true;
+        }
+      }
+      return false;
+    }
+
+    function showHint(text) {
+      messageElement.textContent = text;
+      messageElement.classList.remove('win-message');
     }
 
     function selectCell(row, col) {
       clearSelection();
       selectedCell = { row, col };
-      const idx = row * boardSize + col;
-      gameBoardElement.children[idx].classList.add('selected');
+      gameBoardElement.children[row * boardSize + col].classList.add('selected');
+
+      if (subMode === 'slide') {
+        // Highlight the cells this piece can slide into
+        [[1, 0], [-1, 0], [0, 1], [0, -1]].forEach(([dr, dc]) => {
+          const r = row + dr, c = col + dc;
+          if (r >= 0 && r < boardSize && c >= 0 && c < boardSize && gameBoard[r][c] === '') {
+            gameBoardElement.children[r * boardSize + c].classList.add('move-hint');
+          }
+        });
+      }
     }
 
     function clearSelection() {
       if (selectedCell) {
-        const idx = selectedCell.row * boardSize + selectedCell.col;
-        const cell = gameBoardElement.children[idx];
+        const cell = gameBoardElement.children[selectedCell.row * boardSize + selectedCell.col];
         if (cell) cell.classList.remove('selected');
       }
+      Array.from(gameBoardElement.children).forEach(c => c.classList.remove('move-hint'));
       selectedCell = null;
     }
 
@@ -640,7 +706,9 @@
       if (phaseLabelElement) {
         phaseLabelElement.textContent = phase === 'placing'
           ? 'Placing Phase'
-          : 'Movement Phase - slide a piece to win!';
+          : (subMode === 'slide'
+            ? 'Slide Phase - one step at a time'
+            : 'Pick & Place Phase - jump anywhere');
       }
     }
 
@@ -850,7 +918,17 @@
       modeClassicButton.classList.toggle('active', mode === 'classic');
       modeNeverEndsButton.classList.toggle('active', mode === 'never-ends');
       piecesInfoElement.style.display = mode === 'never-ends' ? 'flex' : 'none';
+      submodeRow.style.display = mode === 'never-ends' ? 'flex' : 'none';
 
+      resetGame();
+    }
+
+    // Change Never Ends movement style
+    function setSubMode(newSub) {
+      if (subMode === newSub) return;
+      subMode = newSub;
+      subPickButton.classList.toggle('active', subMode === 'pick');
+      subSlideButton.classList.toggle('active', subMode === 'slide');
       resetGame();
     }
 
@@ -862,6 +940,8 @@
     size7Button.addEventListener('click', () => changeBoardSize(7));
     modeClassicButton.addEventListener('click', () => setMode('classic'));
     modeNeverEndsButton.addEventListener('click', () => setMode('never-ends'));
+    subPickButton.addEventListener('click', () => setSubMode('pick'));
+    subSlideButton.addEventListener('click', () => setSubMode('slide'));
 
     // Initialize the game when page loads
     window.onload = initGame;
